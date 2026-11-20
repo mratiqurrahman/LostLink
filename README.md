@@ -1,4 +1,4 @@
-**# MIRA-Net**
+**#MIRA-Net**
 
 MIRA-Net is a small neural network that estimates whether a Lost post and a Found post refer to the same physical item.
 
