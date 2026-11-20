@@ -163,9 +163,4 @@ Training and serving use the same feature code. `scripts/export_onnx.py` exports
 - pipeline: training history, early stopping, determinism, monitor schedule, behaviour tests, direction probes, reload parity, ONNX parity
 - scripts: every command line script end to end
 - embeddings: record building and image preparation with stand-in embedders
-- static: no comments, no docstrings, plain ASCII English, no unused imports, no undefined names
 
-## Limits
-
-- The DINOv2, e5 and background-removal backends in `mira_net/embeddings.py` were not run during development because they need model downloads. The logic around them is tested with stand-in embedders. Run `scripts/prepare_pair_monitor.py` once on your machine before the first monitored training run.
-- Probabilities are calibrated on the validation split of the table used for training. When the feature distributions change, refit the calibrators and thresholds on matching validation data.
