@@ -1,0 +1,4 @@
+split,normal_mode_lost_posts,posts_with_exactly_one_positive,posts_without_positive,posts_with_several_positives,mean_candidates_per_post
+test,267,267,0,0,20.55056179775281
+train,1146,1146,0,0,5.2513089005235605
+val,247,247,0,0,22.133603238866396

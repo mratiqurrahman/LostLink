@@ -1,0 +1,9 @@
+feature_set,val_pr_auc,val_roc_auc
+"all features, unconstrained",0.8673079041288645,0.9834022598870056
+without distance and time features,0.42753272889576494,0.90425
+"only distance, time and mode flag",0.22632023278042449,0.7625542372881357
+without image features,0.4013450076274841,0.8226757062146892
+without description features,0.8673079041288645,0.9834022598870056
+direction-constrained: similarities only,0.8540093711863479,0.9823316384180791
+direction-constrained: distance and time only,0.5616203781831917,0.9502053672316384
+direction-constrained: all directional features,0.47500839946257917,0.9415121468926553

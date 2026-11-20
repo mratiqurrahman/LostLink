@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private datasets and images
+data/
+datasets/
+private/
+mira_net_training_data*.csv
+
+# Training outputs
+outputs/
+training_outputs/
+logs/
+checkpoints/
+
+# Model weights and exports
+*.pt
+*.pth
+*.onnx
+*.npz
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local example manifest containing image paths
+/examples/pair_manifest_example.json

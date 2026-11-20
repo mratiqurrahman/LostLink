@@ -1,0 +1,277 @@
+{
+  "validation_passed": true,
+  "checks": [
+    {
+      "check": "required_columns_present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "forbidden_columns_absent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pair_id_unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mode_values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "split_values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "label_binary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "label_matches_item_identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "split_group_in_single_split",
+      "passed": true,
+      "detail": "groups crossing splits=0"
+    },
+    {
+      "check": "lost_physical_item_id_in_single_split",
+      "passed": true,
+      "detail": "ids crossing splits=0"
+    },
+    {
+      "check": "found_physical_item_id_in_single_split",
+      "passed": true,
+      "detail": "ids crossing splits=0"
+    },
+    {
+      "check": "lost_post_id_in_single_split",
+      "passed": true,
+      "detail": "ids crossing splits=0"
+    },
+    {
+      "check": "found_post_id_in_single_split",
+      "passed": true,
+      "detail": "ids crossing splits=0"
+    },
+    {
+      "check": "main_categories_known",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "numeric_columns_complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "time_difference_recomputes",
+      "passed": true,
+      "detail": "max_abs_error=0.000033"
+    },
+    {
+      "check": "distance_recomputes",
+      "passed": true,
+      "detail": "max_abs_error=0.000050"
+    },
+    {
+      "check": "distance_within_bound",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "time_within_bound",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "image_mask_matches_photo_count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "image_similarity_zero_when_missing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "found_has_three_or_more_photos",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "text_similarity_zero_when_missing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "direct_claim_has_no_description",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "normal_mode_has_description",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "item_similarity_zero_when_missing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "main_match_column_consistent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "sub_match_column_consistent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "normal_mode_subcategory_gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "normal_cross_main_only_with_other_category",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "positive_image_similarity_floor",
+      "passed": true,
+      "detail": "below_floor=0"
+    },
+    {
+      "check": "similarity_range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "subcategory_belongs_to_main_category",
+      "passed": true,
+      "detail": "invalid pairs=0"
+    },
+    {
+      "check": "language_codes",
+      "passed": true,
+      "detail": "bn,en,mixed"
+    }
+  ],
+  "repeated_pairs": {
+    "rows": 19600,
+    "physical_pairs": 18110,
+    "pairs_used_more_than_once": 474,
+    "rows_in_repeated_pairs": 1964,
+    "repeated_pairs_by_label": {
+      "1": 474
+    },
+    "all_pairs_by_label": {
+      "0": 17600,
+      "1": 510
+    },
+    "repeat_count_distribution": {
+      "1": 17636,
+      "2": 84,
+      "3": 100,
+      "4": 106,
+      "5": 80,
+      "6": 68,
+      "7": 26,
+      "8": 8,
+      "9": 2
+    },
+    "repeated_pairs_with_multiple_scenarios": 465,
+    "repeated_pairs_with_multiple_twin_groups": 421,
+    "repeated_pairs_where_lost_post_changes": 474,
+    "repeated_pairs_where_found_post_changes": 0,
+    "repeated_pairs_where_lost_photo_count_changes": 392,
+    "repeated_pairs_where_found_photo_count_changes": 0,
+    "repeated_pairs_where_lost_time_changes": 449,
+    "repeated_pairs_where_found_time_changes": 0,
+    "repeated_pairs_where_lost_location_changes": 442,
+    "repeated_pairs_where_found_location_changes": 0,
+    "found_posts_reused_across_rows": 500,
+    "positive_weight_min": 0.43572984749455335,
+    "positive_weight_max": 3.9215686274509802,
+    "positive_weight_mean": 1.0,
+    "independent_positive_pairs": 510,
+    "positive_rows": 2000
+  },
+  "consistency": {
+    "lost_posts": 4288,
+    "lost_posts_with_varying_attributes": 0,
+    "found_posts": 15822,
+    "found_posts_with_varying_attributes": 0,
+    "lost_posts_spanning_both_modes": 0,
+    "twin_groups": 18860,
+    "twin_groups_mixing_labels": 0,
+    "twin_groups_spanning_several_items": 0,
+    "twin_groups_spanning_several_found_posts": 0,
+    "lost_coordinates_outside_country_bounds": 0,
+    "found_coordinates_outside_country_bounds": 0,
+    "positives_with_different_main_category": 25,
+    "positives_with_different_subcategory": 100
+  },
+  "notes": {
+    "text_columns_checked": [
+      "lost_description",
+      "found_description",
+      "lost_item_name",
+      "found_item_name"
+    ],
+    "share_of_text_values_with_question_mark_runs": {
+      "lost_description": 0.6464176290360594,
+      "found_description": 0.6996428571428571,
+      "lost_item_name": 0.5255131964809384,
+      "found_item_name": 0.5155425219941349
+    },
+    "cross_main_pairs": 268,
+    "cross_main_with_lost_other": 268,
+    "cross_main_with_found_other": 0,
+    "physical_pairs_spanning_multiple_twin_groups": 421,
+    "direct_claim_positive_max_distance_km": 4.8084,
+    "direct_claim_positive_max_abs_time_hours": 45.4667,
+    "direct_claim_negative_min_distance_km": 0.5012,
+    "direct_claim_negative_share_beyond_positive_max_distance": 0.6105769230769231
+  },
+  "overview": {
+    "rows": 19600,
+    "positives": 2000,
+    "splits": [
+      {
+        "split": "train",
+        "rows": 6993,
+        "positives": 1393,
+        "negatives": 5600,
+        "positive_share": 0.1991991991991992,
+        "direct_claim_rows": 975
+      },
+      {
+        "split": "val",
+        "rows": 6295,
+        "positives": 295,
+        "negatives": 6000,
+        "positive_share": 0.04686258935663225,
+        "direct_claim_rows": 828
+      },
+      {
+        "split": "test",
+        "rows": 6312,
+        "positives": 312,
+        "negatives": 6000,
+        "positive_share": 0.049429657794676805,
+        "direct_claim_rows": 825
+      }
+    ]
+  }
+}
