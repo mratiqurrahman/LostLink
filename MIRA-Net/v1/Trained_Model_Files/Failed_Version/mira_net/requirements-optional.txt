@@ -1,0 +1,5 @@
+onnxruntime>=1.14
+torch>=2.0
+transformers>=4.35
+pillow>=9.0
+rembg>=2.0

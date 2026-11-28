@@ -1,0 +1,48 @@
+[
+  {
+    "mode": "normal",
+    "lost_main_category": "Bags & Luggage",
+    "found_main_category": "Bags & Luggage",
+    "lost_subcategory": "Backpack",
+    "found_subcategory": "Backpack",
+    "image_similarity_max": 0.84,
+    "lost_image_count": 1,
+    "found_image_count": 4,
+    "description_similarity": 0.88,
+    "lost_description_language": "en",
+    "found_description_language": "bn",
+    "distance_km": 0.35,
+    "time_difference_hours": 3.5
+  },
+  {
+    "mode": "normal",
+    "lost_main_category": "Electronics & Gadgets",
+    "found_main_category": "Electronics & Gadgets",
+    "lost_subcategory": "Mobile Phone",
+    "found_subcategory": "Mobile Phone",
+    "lost_image_count": 0,
+    "found_image_count": 3,
+    "description_similarity": 0.81,
+    "lost_description_language": "en",
+    "found_description_language": "en",
+    "lost_lat": 23.7806,
+    "lost_lng": 90.4078,
+    "found_lat": 23.7925,
+    "found_lng": 90.4140,
+    "lost_timestamp": "2026-10-01T09:00:00+06:00",
+    "found_timestamp": "2026-10-01T15:30:00+06:00"
+  },
+  {
+    "mode": "direct_claim",
+    "lost_main_category": "Keys & Locks",
+    "found_main_category": "Keys & Locks",
+    "lost_subcategory": "House Key",
+    "found_subcategory": "House Key",
+    "image_similarity_max": 0.72,
+    "lost_image_count": 2,
+    "found_image_count": 3,
+    "found_description_language": "en",
+    "distance_km": 1.4,
+    "time_difference_hours": 9.0
+  }
+]

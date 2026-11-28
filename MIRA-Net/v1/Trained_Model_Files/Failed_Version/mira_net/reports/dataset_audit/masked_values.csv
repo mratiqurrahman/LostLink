@@ -1,0 +1,6 @@
+value_column,mask_column,masked_rows,masked_rows_with_nonzero_value,unmasked_rows_with_zero_value
+image_similarity_max,image_missing_mask,3056,0,0
+image_similarity_mean,image_missing_mask,3056,0,0
+image_similarity_top3_mean,image_missing_mask,3056,0,0
+text_similarity_e5_cosine,text_missing_mask,2628,0,0
+item_name_similarity_e5_cosine,item_name_missing_mask,17895,0,0

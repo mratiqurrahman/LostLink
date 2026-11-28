@@ -1,0 +1,8 @@
+column,missing_rows,missing_share,rule,unexpected_missing,unexpected_present,verdict
+lost_item_name,17895,0.9130102040816327,missing exactly where the item name mask is 1,0,0,expected
+found_item_name,17895,0.9130102040816327,missing exactly where the item name mask is 1,0,0,expected
+lost_description,2628,0.13408163265306122,missing exactly on direct-claim rows,0,0,expected
+lost_description_language,2628,0.13408163265306122,missing exactly on direct-claim rows,0,0,expected
+lost_desc_writer_id,2628,0.13408163265306122,missing exactly on direct-claim rows,0,0,expected
+lost_image_paths,3056,0.15591836734693879,missing exactly where the Lost post has no photo,0,0,expected
+dataset_note,6933,0.35372448979591836,"free-text note, optional",0,0,optional

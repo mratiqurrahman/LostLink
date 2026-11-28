@@ -1,0 +1,29 @@
+features,values,rows,positives,positive_rate
+mode + distance_bin,direct_claim + <=0.5,135,135,1.0
+has_description + distance_bin,0 + <=0.5,135,135,1.0
+lost_language + distance_bin,none + <=0.5,135,135,1.0
+subcategory_match,0,100,100,1.0
+mode + subcategory_match,direct_claim + 0,100,100,1.0
+has_lost_image + subcategory_match,1 + 0,100,100,1.0
+has_description + subcategory_match,0 + 0,100,100,1.0
+has_item_name + subcategory_match,0 + 0,100,100,1.0
+subcategory_match + main_category_match,0 + 1,100,100,1.0
+subcategory_match + language_cross,0 + 0,100,100,1.0
+subcategory_match + lost_language,0 + none,100,100,1.0
+subcategory_match + found_before_lost,0 + 0,100,100,1.0
+has_lost_image + language_cross,0 + 1,83,83,1.0
+language_cross + lost_photo_count,1 + 0,83,83,1.0
+subcategory_match + lost_photo_count,0 + 1,82,82,1.0
+subcategory_match + found_photo_count,0 + 3,66,66,1.0
+mode + distance_bin,direct_claim + <=0.05,59,59,1.0
+has_description + distance_bin,0 + <=0.05,59,59,1.0
+lost_language + distance_bin,none + <=0.05,59,59,1.0
+subcategory_match + distance_bin,0 + <=5,51,51,1.0
+mode + lost_photo_count,direct_claim + 2,48,48,1.0
+has_description + lost_photo_count,0 + 2,48,48,1.0
+lost_language + lost_photo_count,none + 2,48,48,1.0
+subcategory_match + found_language,0 + mixed,44,44,1.0
+subcategory_match + time_gap_bin,0 + <=3h,43,43,1.0
+subcategory_match + found_language,0 + en,35,35,1.0
+subcategory_match + time_gap_bin,0 + <=48h,33,33,1.0
+subcategory_match + distance_bin,0 + <=0.5,32,32,1.0

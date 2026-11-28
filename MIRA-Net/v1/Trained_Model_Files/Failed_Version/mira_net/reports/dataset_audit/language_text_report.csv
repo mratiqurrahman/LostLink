@@ -1,0 +1,7 @@
+side,language,rows,share_with_latin_letters,share_with_bengali_letters,share_with_question_mark_runs,length_min,length_max
+lost,bn,6876,0.0,1.0,0.0,3,46
+lost,en,6001,1.0,0.0,0.0,3,46
+lost,mixed,4095,1.0,1.0,0.0,7,48
+found,bn,7239,0.0,1.0,0.0,3,60
+found,en,5887,1.0,0.0,0.0,3,59
+found,mixed,6474,1.0,1.0,0.0,8,57

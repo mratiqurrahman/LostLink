@@ -1,0 +1,72 @@
+{
+  "pairs": [
+    {
+      "name": "pair_01",
+      "kind": "positive",
+      "label": 1,
+      "mode": "normal",
+      "lost": {
+        "images": ["images/pair_01_lost_1.jpg"],
+        "description": "black backpack with a red zip",
+        "lat": 23.7806,
+        "lng": 90.4078,
+        "timestamp": "2026-10-01T09:00:00+06:00",
+        "main_category": "Bags & Luggage",
+        "subcategory": "Backpack"
+      },
+      "found": {
+        "images": ["images/pair_01_found_1.jpg", "images/pair_01_found_2.jpg", "images/pair_01_found_3.jpg"],
+        "description": "black bag with red zipper",
+        "lat": 23.7811,
+        "lng": 90.4101,
+        "timestamp": "2026-10-01T12:00:00+06:00",
+        "main_category": "Bags & Luggage",
+        "subcategory": "Backpack"
+      }
+    },
+    {
+      "name": "pair_02",
+      "kind": "hard_negative",
+      "label": 0,
+      "mode": "normal",
+      "lost": {
+        "images": ["images/pair_02_lost_1.jpg"],
+        "description": "black backpack with a red zip",
+        "lat": 23.7806,
+        "lng": 90.4078,
+        "timestamp": "2026-10-01T09:00:00+06:00",
+        "main_category": "Bags & Luggage",
+        "subcategory": "Backpack"
+      },
+      "found": {
+        "images": ["images/pair_02_found_1.jpg", "images/pair_02_found_2.jpg", "images/pair_02_found_3.jpg"],
+        "description": "black backpack with red zip",
+        "lat": 23.7809,
+        "lng": 90.4080,
+        "timestamp": "2026-10-01T09:40:00+06:00",
+        "main_category": "Bags & Luggage",
+        "subcategory": "Backpack"
+      }
+    },
+    {
+      "name": "pair_03",
+      "kind": "normal_negative",
+      "label": 0,
+      "features": {
+        "mode": "normal",
+        "lost_main_category": "Keys & Locks",
+        "found_main_category": "Keys & Locks",
+        "lost_subcategory": "House Key",
+        "found_subcategory": "House Key",
+        "image_similarity_max": 0.31,
+        "lost_image_count": 1,
+        "found_image_count": 3,
+        "description_similarity": 0.8,
+        "lost_description_language": "en",
+        "found_description_language": "en",
+        "distance_km": 35.0,
+        "time_difference_hours": 80.0
+      }
+    }
+  ]
+}
