@@ -1,0 +1,78 @@
+{
+  "status": "completed",
+  "evaluation_type": "real_image_diagnostic_only",
+  "timestamp": "20261206_040259",
+  "lost_image_count": 22,
+  "found_image_count": 36,
+  "total_pair_count": 792,
+  "positive_pair_count": 33,
+  "negative_pair_count": 759,
+  "model": "dinov2_vits14",
+  "device": "cpu",
+  "pipeline": [
+    "ISNet",
+    "DINOv2"
+  ],
+  "feature_dimensions": {
+    "global": 384,
+    "patch_count": 256,
+    "patch": 384
+  },
+  "positive_scores": {
+    "global_similarity": {
+      "count": 33,
+      "mean": 0.735348,
+      "minimum": 0.491386,
+      "maximum": 1.0
+    },
+    "local_similarity": {
+      "count": 33,
+      "mean": 0.844367,
+      "minimum": 0.727267,
+      "maximum": 1.0
+    },
+    "patch_match_coverage": {
+      "count": 33,
+      "mean": 0.888376,
+      "minimum": 0.658203,
+      "maximum": 1.0
+    }
+  },
+  "negative_scores": {
+    "global_similarity": {
+      "count": 759,
+      "mean": 0.175955,
+      "minimum": -0.062514,
+      "maximum": 0.656089
+    },
+    "local_similarity": {
+      "count": 759,
+      "mean": 0.665345,
+      "minimum": 0.501417,
+      "maximum": 0.84473
+    },
+    "patch_match_coverage": {
+      "count": 759,
+      "mean": 0.583102,
+      "minimum": 0.089844,
+      "maximum": 0.941406
+    }
+  },
+  "ranking": {
+    "lost_items_with_positive": 11,
+    "lost_items_without_positive": 11,
+    "top1_positive_count": 11,
+    "top1_evaluated_count": 11
+  },
+  "limitations": [
+    "This is a diagnostic evaluation, not a validated production benchmark.",
+    "DINOv2 scores are not calibrated MIRA-Net image features.",
+    "MIRA-Net checkpoint and calibration were not modified.",
+    "No database records were created or changed.",
+    "Original image files were not modified."
+  ],
+  "output_files": {
+    "pair_scores_csv": "D:\\LostLink\\test_images\\results\\real_image_pairs_20261206_040259.csv",
+    "lost_rankings_csv": "D:\\LostLink\\test_images\\results\\real_image_rankings_20261206_040259.csv"
+  }
+}

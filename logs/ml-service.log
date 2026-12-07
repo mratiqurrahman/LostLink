@@ -1,0 +1,4 @@
+MIRA-Net service listening on http://127.0.0.1:5000
+The first prediction may download intfloat/multilingual-e5-base if it is not cached.
+ * Serving Flask app 'app'
+ * Debug mode: off

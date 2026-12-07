@@ -1,0 +1,138 @@
+{
+  "release_name": "MIRA-Net v2 Final Synthetic Benchmark Release",
+  "release_date": "2026-12-03",
+  "model": "E2_R025_S37",
+  "best_validation_epoch": 22,
+  "final_test_completed": true,
+  "final_test_evaluated_once": true,
+  "reranker_included": false,
+  "training_after_final_test": false,
+  "checkpoint_sha256": "9f15c5fbbe7a01560055fc05d7a01f2396ba62c2df020243123572452925a69e",
+  "dataset_sha256": "bb91b0f9b6ff732a2a56fe4208b3a9818851815bce1d0ba2507d4d895b7066ce",
+  "final_test_rows": 114000,
+  "final_test_queries": 7600,
+  "final_test_lock_preserved": true,
+  "file_count_before_manifest": 24,
+  "files": [
+    {
+      "path": "FINAL_RESULTS.md",
+      "size_bytes": 3307,
+      "sha256": "9141b656dce5f7de124027d53d85e9f5dc3bed69fde87eac1b0f614a6609c6b1"
+    },
+    {
+      "path": "evaluation/final_test_report.json",
+      "size_bytes": 91271,
+      "sha256": "0032c6f4c72266cdf61d7d677d2d31e2ec892774932388d0590d3b4d22a33545"
+    },
+    {
+      "path": "model/calibration.json",
+      "size_bytes": 652,
+      "sha256": "6d9a4be2eca6bdb5fbbeef7c16f990c216311984dad66d4de33a47d8a8e011d9"
+    },
+    {
+      "path": "model/model_state.pt",
+      "size_bytes": 78197,
+      "sha256": "9f15c5fbbe7a01560055fc05d7a01f2396ba62c2df020243123572452925a69e"
+    },
+    {
+      "path": "model/training_complete.json",
+      "size_bytes": 355,
+      "sha256": "e2b4a14ea586233db4cbeb695aef71273eac2d86dbe4880128f45361f2804354"
+    },
+    {
+      "path": "model/training_config.json",
+      "size_bytes": 621,
+      "sha256": "5e490bd811a91abb81fc85b2c0216559efa124c5e76b234487adffdd32757035"
+    },
+    {
+      "path": "model/validation_metrics.json",
+      "size_bytes": 13266,
+      "sha256": "663decf4cdddb195b88ff85f3231b79312e79812af394fb46920f2ded6011c50"
+    },
+    {
+      "path": "provenance/FINAL_TEST_EVALUATION_LOCK.json",
+      "size_bytes": 336,
+      "sha256": "a208a0de43274edb3784f18756df96b148150eb34aa39313bb76e3fb1c283f75"
+    },
+    {
+      "path": "provenance/development_split_manifest.csv",
+      "size_bytes": 2113389,
+      "sha256": "b7db5386deeb969c856f1081533a4c43ad78a8e69d77b02bbcae4155d1d28895"
+    },
+    {
+      "path": "provenance/final_test_integrity_record.json",
+      "size_bytes": 881,
+      "sha256": "784090e5bb596ed1568baa5195a50b60423e30fb6d3705a4a023f8e7b7a986be"
+    },
+    {
+      "path": "provenance/final_test_staging_manifest.json",
+      "size_bytes": 1940,
+      "sha256": "8486d3fdb0183d868de20d8509349eaacae5de8ac3d010ad68e3fb44403e95f4"
+    },
+    {
+      "path": "provenance/original_split_manifest.csv",
+      "size_bytes": 2522676,
+      "sha256": "5074460d3283a88069804078b9c5de341c76f3a61006a1b44109563e98bd13c9"
+    },
+    {
+      "path": "research_experiments/REJECTED_RERANKER_EXPERIMENT.md",
+      "size_bytes": 719,
+      "sha256": "c62133b09dd38026781b38d2edcb8a2ff4ac6aad9eebb42a29820d1444a4c384"
+    },
+    {
+      "path": "research_experiments/rejected_reranker_meta_validation_report.json",
+      "size_bytes": 1889,
+      "sha256": "4d63f69b031880cda042b88c2b3c9c68f08e776f5664f9ff1d96d3495c8f6d12"
+    },
+    {
+      "path": "research_experiments/rejected_reranker_training_report.json",
+      "size_bytes": 3605,
+      "sha256": "e6eb98f82b01f26b5000c7d57c8ef41f448d276029ab68917f58d9031a0cfb6d"
+    },
+    {
+      "path": "source/directional_probes.py",
+      "size_bytes": 7460,
+      "sha256": "156cab2283abd413d6009c2d823e080f75bfd6cdd7798f13426744c70cff222e"
+    },
+    {
+      "path": "source/evaluate.py",
+      "size_bytes": 14182,
+      "sha256": "75cad77459cfc22eb25ad872a22697a57586867a33e940aea4f701809fc79e50"
+    },
+    {
+      "path": "source/generate_dataset.py",
+      "size_bytes": 78862,
+      "sha256": "acb45ce8fabbe183908371a7f9f46c7f666810619e7ee4a22e202306d0b4d590"
+    },
+    {
+      "path": "source/model.py",
+      "size_bytes": 4182,
+      "sha256": "68c6374a1f69c46b0e7a1f801deff918c39c80ca7062f1a98f96070c276e5248"
+    },
+    {
+      "path": "source/prepare_e5_features.py",
+      "size_bytes": 5205,
+      "sha256": "42d6d277cf8300be1a560a70fa7dd55c87ffc5907a5d59ab54d8bafa1427a2bc"
+    },
+    {
+      "path": "source/requirements.txt",
+      "size_bytes": 80,
+      "sha256": "5fd2794736d5f0f452e3e46b2a30f769651b057267f6798aec6062074a3b279a"
+    },
+    {
+      "path": "source/rewrite_descriptions.py",
+      "size_bytes": 22149,
+      "sha256": "9b35555aa20d469f82ca862c9a4e446193783e8a40a5dc584985f810235faab0"
+    },
+    {
+      "path": "source/run_experiments.py",
+      "size_bytes": 1888,
+      "sha256": "39dad768402ad59818444c96455e862685f123082a961dce9cf977378672715f"
+    },
+    {
+      "path": "source/train.py",
+      "size_bytes": 13210,
+      "sha256": "d2b7f67ab8f0d3204de96274c75f56583357a2d9f59f294d232852fdae57a862"
+    }
+  ]
+}

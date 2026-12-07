@@ -1,0 +1,30 @@
+server:
+  port: 8080
+  error:
+    include-message: always
+spring:
+  application:
+    name: lostlink-api
+  datasource:
+    url: ${DB_URL:jdbc:mariadb://localhost:3306/lostlink_new?useUnicode=true&characterEncoding=utf8}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+    driver-class-name: org.mariadb.jdbc.Driver
+  servlet:
+    multipart:
+      max-file-size: 8MB
+      max-request-size: 70MB
+  jackson:
+    default-property-inclusion: non_null
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+lostlink:
+  jwt-secret: ${JWT_SECRET:local-development-jwt-secret-change-before-deployment-2026}
+  encryption-secret: ${ENCRYPTION_SECRET:local-development-encryption-secret-change-before-deployment}
+  ml-url: ${ML_URL:http://127.0.0.1:5000}
+  ml-token: ${ML_SHARED_TOKEN:local-development-ml-token}
+  storage-root: ${STORAGE_ROOT:../uploads/private}
+  allowed-origins: ${ALLOWED_ORIGINS:http://localhost,http://localhost:80,http://127.0.0.1}

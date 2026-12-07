@@ -1,0 +1,14 @@
+{
+  "release_identifier": "MIRA_Net_v2_Final_Synthetic_Release_20261203",
+  "display_name": "MIRA-Net",
+  "integration_mode": "no_image",
+  "checkpoint": "model/model_state.pt",
+  "checkpoint_sha256": "9f15c5fbbe7a01560055fc05d7a01f2396ba62c2df020243123572452925a69e",
+  "architecture": "source/model.py",
+  "calibration": "model/calibration.json",
+  "training_configuration": "model/training_config.json",
+  "official_source_manifest": "official_release_manifest.json",
+  "benchmark_type": "synthetic",
+  "image_features_enabled": false,
+  "architecture_sha256": "68c6374a1f69c46b0e7a1f801deff918c39c80ca7062f1a98f96070c276e5248"
+}

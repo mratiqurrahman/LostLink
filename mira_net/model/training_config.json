@@ -1,0 +1,15 @@
+{
+  "dataset": "/kaggle/working/MIRA_Net_v2_dataset_e5.csv",
+  "split_manifest": "/kaggle/input/datasets/mratiqur/mira-net-v2-expanded-dataset-and-model-package/MIRA_Net_v2_Package/data/split_manifest.csv",
+  "src_dir": "/kaggle/input/datasets/mratiqur/mira-net-v2-expanded-dataset-and-model-package/MIRA_Net_v2_Package/src",
+  "output_dir": "/kaggle/working/MIRA_Net_v2_Validation_Grid_20261128/E2_R025_S37",
+  "experiment": "E2",
+  "target_positive_ratio": 0.25,
+  "seed": 37,
+  "epochs": 40,
+  "epochs_this_run": 40,
+  "patience": 7,
+  "groups_per_batch": 32,
+  "device": "auto",
+  "include_view_availability": false
+}

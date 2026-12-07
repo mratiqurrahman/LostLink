@@ -1,0 +1,2005 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Electronics & Gadgets",
+      "sortOrder": 1
+    },
+    {
+      "id": 2,
+      "name": "Bags & Luggage",
+      "sortOrder": 2
+    },
+    {
+      "id": 3,
+      "name": "Personal Accessories",
+      "sortOrder": 3
+    },
+    {
+      "id": 4,
+      "name": "Jewelry & Ornaments",
+      "sortOrder": 4
+    },
+    {
+      "id": 5,
+      "name": "Clothing & Footwear",
+      "sortOrder": 5
+    },
+    {
+      "id": 6,
+      "name": "Documents & Cards",
+      "sortOrder": 6
+    },
+    {
+      "id": 7,
+      "name": "Keys & Locks",
+      "sortOrder": 7
+    },
+    {
+      "id": 8,
+      "name": "Books & Stationery",
+      "sortOrder": 8
+    },
+    {
+      "id": 9,
+      "name": "Money & Financial Items",
+      "sortOrder": 9
+    },
+    {
+      "id": 10,
+      "name": "Household Items",
+      "sortOrder": 10
+    },
+    {
+      "id": 11,
+      "name": "Sports & Fitness Equipment",
+      "sortOrder": 11
+    },
+    {
+      "id": 12,
+      "name": "Tools & Equipment",
+      "sortOrder": 12
+    },
+    {
+      "id": 13,
+      "name": "Medical & Health Items",
+      "sortOrder": 13
+    },
+    {
+      "id": 14,
+      "name": "Toys & Games",
+      "sortOrder": 14
+    },
+    {
+      "id": 15,
+      "name": "Musical Instruments",
+      "sortOrder": 15
+    },
+    {
+      "id": 16,
+      "name": "Vehicle Accessories",
+      "sortOrder": 16
+    },
+    {
+      "id": 17,
+      "name": "Baby & Kids Items",
+      "sortOrder": 17
+    },
+    {
+      "id": 18,
+      "name": "Personal Care & Beauty",
+      "sortOrder": 18
+    },
+    {
+      "id": 19,
+      "name": "Other",
+      "sortOrder": 19
+    }
+  ],
+  "subcategories": [
+    {
+      "id": 1,
+      "categoryId": 1,
+      "name": "Mobile Phone",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 2,
+      "categoryId": 1,
+      "name": "Laptop",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 3,
+      "categoryId": 1,
+      "name": "Tablet",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 4,
+      "categoryId": 1,
+      "name": "Digital Camera",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 5,
+      "categoryId": 1,
+      "name": "Headphones",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 6,
+      "categoryId": 1,
+      "name": "Earbuds",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 7,
+      "categoryId": 1,
+      "name": "Charger",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 8,
+      "categoryId": 1,
+      "name": "Charging Cable",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 9,
+      "categoryId": 1,
+      "name": "Power Bank",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 10,
+      "categoryId": 1,
+      "name": "Smartwatch",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 11,
+      "categoryId": 1,
+      "name": "Speaker",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 12,
+      "categoryId": 1,
+      "name": "USB Flash Drive",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 13,
+      "categoryId": 1,
+      "name": "Memory Card",
+      "sortOrder": 13,
+      "isOther": false
+    },
+    {
+      "id": 14,
+      "categoryId": 1,
+      "name": "External Hard Drive",
+      "sortOrder": 14,
+      "isOther": false
+    },
+    {
+      "id": 15,
+      "categoryId": 1,
+      "name": "Computer Mouse",
+      "sortOrder": 15,
+      "isOther": false
+    },
+    {
+      "id": 16,
+      "categoryId": 1,
+      "name": "Computer Keyboard",
+      "sortOrder": 16,
+      "isOther": false
+    },
+    {
+      "id": 17,
+      "categoryId": 1,
+      "name": "Computer Monitor",
+      "sortOrder": 17,
+      "isOther": false
+    },
+    {
+      "id": 18,
+      "categoryId": 1,
+      "name": "Remote Control",
+      "sortOrder": 18,
+      "isOther": false
+    },
+    {
+      "id": 19,
+      "categoryId": 1,
+      "name": "Adapter",
+      "sortOrder": 19,
+      "isOther": false
+    },
+    {
+      "id": 20,
+      "categoryId": 1,
+      "name": "SIM Card",
+      "sortOrder": 20,
+      "isOther": false
+    },
+    {
+      "id": 21,
+      "categoryId": 1,
+      "name": "Mobile Phone Case",
+      "sortOrder": 21,
+      "isOther": false
+    },
+    {
+      "id": 22,
+      "categoryId": 1,
+      "name": "Screen Protector",
+      "sortOrder": 22,
+      "isOther": false
+    },
+    {
+      "id": 23,
+      "categoryId": 1,
+      "name": "Tripod",
+      "sortOrder": 23,
+      "isOther": false
+    },
+    {
+      "id": 24,
+      "categoryId": 1,
+      "name": "Gaming Console",
+      "sortOrder": 24,
+      "isOther": false
+    },
+    {
+      "id": 25,
+      "categoryId": 1,
+      "name": "Other",
+      "sortOrder": 25,
+      "isOther": true
+    },
+    {
+      "id": 26,
+      "categoryId": 2,
+      "name": "Backpack",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 27,
+      "categoryId": 2,
+      "name": "Handbag",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 28,
+      "categoryId": 2,
+      "name": "School Bag",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 29,
+      "categoryId": 2,
+      "name": "Laptop Bag",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 30,
+      "categoryId": 2,
+      "name": "Suitcase",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 31,
+      "categoryId": 2,
+      "name": "Travel Bag",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 32,
+      "categoryId": 2,
+      "name": "Duffel Bag",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 33,
+      "categoryId": 2,
+      "name": "Briefcase",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 34,
+      "categoryId": 2,
+      "name": "Tote Bag",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 35,
+      "categoryId": 2,
+      "name": "Gym Bag",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 36,
+      "categoryId": 2,
+      "name": "Pouch",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 37,
+      "categoryId": 2,
+      "name": "Luggage Tag",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 38,
+      "categoryId": 2,
+      "name": "Other",
+      "sortOrder": 13,
+      "isOther": true
+    },
+    {
+      "id": 39,
+      "categoryId": 3,
+      "name": "Wristwatch",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 40,
+      "categoryId": 3,
+      "name": "Sunglasses",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 41,
+      "categoryId": 3,
+      "name": "Prescription Eyeglasses",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 42,
+      "categoryId": 3,
+      "name": "Belt",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 43,
+      "categoryId": 3,
+      "name": "Headwear",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 44,
+      "categoryId": 3,
+      "name": "Umbrella",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 45,
+      "categoryId": 3,
+      "name": "Wallet",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 46,
+      "categoryId": 3,
+      "name": "Cufflink",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 47,
+      "categoryId": 3,
+      "name": "Handkerchief",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 48,
+      "categoryId": 3,
+      "name": "Other",
+      "sortOrder": 10,
+      "isOther": true
+    },
+    {
+      "id": 49,
+      "categoryId": 4,
+      "name": "Ring",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 50,
+      "categoryId": 4,
+      "name": "Necklace",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 51,
+      "categoryId": 4,
+      "name": "Earring",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 52,
+      "categoryId": 4,
+      "name": "Bracelet",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 53,
+      "categoryId": 4,
+      "name": "Pendant",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 54,
+      "categoryId": 4,
+      "name": "Anklet",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 55,
+      "categoryId": 4,
+      "name": "Brooch",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 56,
+      "categoryId": 4,
+      "name": "Nose Ring",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 57,
+      "categoryId": 4,
+      "name": "Other",
+      "sortOrder": 9,
+      "isOther": true
+    },
+    {
+      "id": 58,
+      "categoryId": 5,
+      "name": "Shirt",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 59,
+      "categoryId": 5,
+      "name": "T-shirt",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 60,
+      "categoryId": 5,
+      "name": "Trouser",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 61,
+      "categoryId": 5,
+      "name": "Jeans",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 62,
+      "categoryId": 5,
+      "name": "Shorts",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 63,
+      "categoryId": 5,
+      "name": "Jacket",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 64,
+      "categoryId": 5,
+      "name": "Coat",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 65,
+      "categoryId": 5,
+      "name": "Sweater",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 66,
+      "categoryId": 5,
+      "name": "Hoodie",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 67,
+      "categoryId": 5,
+      "name": "Dress",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 68,
+      "categoryId": 5,
+      "name": "Skirt",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 69,
+      "categoryId": 5,
+      "name": "Blazer",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 70,
+      "categoryId": 5,
+      "name": "Uniform",
+      "sortOrder": 13,
+      "isOther": false
+    },
+    {
+      "id": 71,
+      "categoryId": 5,
+      "name": "Raincoat",
+      "sortOrder": 14,
+      "isOther": false
+    },
+    {
+      "id": 72,
+      "categoryId": 5,
+      "name": "Shoe",
+      "sortOrder": 15,
+      "isOther": false
+    },
+    {
+      "id": 73,
+      "categoryId": 5,
+      "name": "Sandal",
+      "sortOrder": 16,
+      "isOther": false
+    },
+    {
+      "id": 74,
+      "categoryId": 5,
+      "name": "Slipper",
+      "sortOrder": 17,
+      "isOther": false
+    },
+    {
+      "id": 75,
+      "categoryId": 5,
+      "name": "Boot",
+      "sortOrder": 18,
+      "isOther": false
+    },
+    {
+      "id": 76,
+      "categoryId": 5,
+      "name": "Sock",
+      "sortOrder": 19,
+      "isOther": false
+    },
+    {
+      "id": 77,
+      "categoryId": 5,
+      "name": "Scarf",
+      "sortOrder": 20,
+      "isOther": false
+    },
+    {
+      "id": 78,
+      "categoryId": 5,
+      "name": "Glove",
+      "sortOrder": 21,
+      "isOther": false
+    },
+    {
+      "id": 79,
+      "categoryId": 5,
+      "name": "Necktie",
+      "sortOrder": 22,
+      "isOther": false
+    },
+    {
+      "id": 80,
+      "categoryId": 5,
+      "name": "Other",
+      "sortOrder": 23,
+      "isOther": true
+    },
+    {
+      "id": 81,
+      "categoryId": 6,
+      "name": "National ID Card",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 82,
+      "categoryId": 6,
+      "name": "Student ID Card",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 83,
+      "categoryId": 6,
+      "name": "Employee ID Card",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 84,
+      "categoryId": 6,
+      "name": "Driving License",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 85,
+      "categoryId": 6,
+      "name": "Passport",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 86,
+      "categoryId": 6,
+      "name": "Birth Certificate",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 87,
+      "categoryId": 6,
+      "name": "Academic Certificate",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 88,
+      "categoryId": 6,
+      "name": "Debit Card",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 89,
+      "categoryId": 6,
+      "name": "Credit Card",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 90,
+      "categoryId": 6,
+      "name": "Business Card",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 91,
+      "categoryId": 6,
+      "name": "Access Card",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 92,
+      "categoryId": 6,
+      "name": "Membership Card",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 93,
+      "categoryId": 6,
+      "name": "Insurance Card",
+      "sortOrder": 13,
+      "isOther": false
+    },
+    {
+      "id": 94,
+      "categoryId": 6,
+      "name": "Vehicle Registration Document",
+      "sortOrder": 14,
+      "isOther": false
+    },
+    {
+      "id": 95,
+      "categoryId": 6,
+      "name": "Library Card",
+      "sortOrder": 15,
+      "isOther": false
+    },
+    {
+      "id": 96,
+      "categoryId": 6,
+      "name": "Ticket",
+      "sortOrder": 16,
+      "isOther": false
+    },
+    {
+      "id": 97,
+      "categoryId": 6,
+      "name": "Boarding Pass",
+      "sortOrder": 17,
+      "isOther": false
+    },
+    {
+      "id": 98,
+      "categoryId": 6,
+      "name": "Other",
+      "sortOrder": 18,
+      "isOther": true
+    },
+    {
+      "id": 99,
+      "categoryId": 7,
+      "name": "House Key",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 100,
+      "categoryId": 7,
+      "name": "Car Key",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 101,
+      "categoryId": 7,
+      "name": "Motorcycle Key",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 102,
+      "categoryId": 7,
+      "name": "Bicycle Key",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 103,
+      "categoryId": 7,
+      "name": "Office Key",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 104,
+      "categoryId": 7,
+      "name": "Locker Key",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 105,
+      "categoryId": 7,
+      "name": "Padlock Key",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 106,
+      "categoryId": 7,
+      "name": "Keychain",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 107,
+      "categoryId": 7,
+      "name": "Key Fob",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 108,
+      "categoryId": 7,
+      "name": "Padlock",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 109,
+      "categoryId": 7,
+      "name": "Other",
+      "sortOrder": 11,
+      "isOther": true
+    },
+    {
+      "id": 110,
+      "categoryId": 8,
+      "name": "Book",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 111,
+      "categoryId": 8,
+      "name": "Textbook",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 112,
+      "categoryId": 8,
+      "name": "Notebook",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 113,
+      "categoryId": 8,
+      "name": "Diary",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 114,
+      "categoryId": 8,
+      "name": "Pen",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 115,
+      "categoryId": 8,
+      "name": "Pencil",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 116,
+      "categoryId": 8,
+      "name": "Marker",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 117,
+      "categoryId": 8,
+      "name": "Highlighter",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 118,
+      "categoryId": 8,
+      "name": "Eraser",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 119,
+      "categoryId": 8,
+      "name": "Sharpener",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 120,
+      "categoryId": 8,
+      "name": "Ruler",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 121,
+      "categoryId": 8,
+      "name": "Calculator",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 122,
+      "categoryId": 8,
+      "name": "Geometry Box",
+      "sortOrder": 13,
+      "isOther": false
+    },
+    {
+      "id": 123,
+      "categoryId": 8,
+      "name": "File",
+      "sortOrder": 14,
+      "isOther": false
+    },
+    {
+      "id": 124,
+      "categoryId": 8,
+      "name": "Folder",
+      "sortOrder": 15,
+      "isOther": false
+    },
+    {
+      "id": 125,
+      "categoryId": 8,
+      "name": "Stapler",
+      "sortOrder": 16,
+      "isOther": false
+    },
+    {
+      "id": 126,
+      "categoryId": 8,
+      "name": "Pencil Case",
+      "sortOrder": 17,
+      "isOther": false
+    },
+    {
+      "id": 127,
+      "categoryId": 8,
+      "name": "Scissors",
+      "sortOrder": 18,
+      "isOther": false
+    },
+    {
+      "id": 128,
+      "categoryId": 8,
+      "name": "Glue Stick",
+      "sortOrder": 19,
+      "isOther": false
+    },
+    {
+      "id": 129,
+      "categoryId": 8,
+      "name": "Adhesive Tape",
+      "sortOrder": 20,
+      "isOther": false
+    },
+    {
+      "id": 130,
+      "categoryId": 8,
+      "name": "Compass",
+      "sortOrder": 21,
+      "isOther": false
+    },
+    {
+      "id": 131,
+      "categoryId": 8,
+      "name": "Protractor",
+      "sortOrder": 22,
+      "isOther": false
+    },
+    {
+      "id": 132,
+      "categoryId": 8,
+      "name": "Correction Pen",
+      "sortOrder": 23,
+      "isOther": false
+    },
+    {
+      "id": 133,
+      "categoryId": 8,
+      "name": "Other",
+      "sortOrder": 24,
+      "isOther": true
+    },
+    {
+      "id": 134,
+      "categoryId": 9,
+      "name": "Banknote",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 135,
+      "categoryId": 9,
+      "name": "Coin",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 136,
+      "categoryId": 9,
+      "name": "Cheque Book",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 137,
+      "categoryId": 9,
+      "name": "Money Clip",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 138,
+      "categoryId": 9,
+      "name": "Bank Passbook",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 139,
+      "categoryId": 9,
+      "name": "Other",
+      "sortOrder": 6,
+      "isOther": true
+    },
+    {
+      "id": 140,
+      "categoryId": 10,
+      "name": "Water Bottle",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 141,
+      "categoryId": 10,
+      "name": "Thermos Flask",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 142,
+      "categoryId": 10,
+      "name": "Lunch Box",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 143,
+      "categoryId": 10,
+      "name": "Food Container",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 144,
+      "categoryId": 10,
+      "name": "Cup",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 145,
+      "categoryId": 10,
+      "name": "Plate",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 146,
+      "categoryId": 10,
+      "name": "Bowl",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 147,
+      "categoryId": 10,
+      "name": "Spoon",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 148,
+      "categoryId": 10,
+      "name": "Fork",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 149,
+      "categoryId": 10,
+      "name": "Table Knife",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 150,
+      "categoryId": 10,
+      "name": "Kitchen Utensil",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 151,
+      "categoryId": 10,
+      "name": "Towel",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 152,
+      "categoryId": 10,
+      "name": "Blanket",
+      "sortOrder": 13,
+      "isOther": false
+    },
+    {
+      "id": 153,
+      "categoryId": 10,
+      "name": "Pillow",
+      "sortOrder": 14,
+      "isOther": false
+    },
+    {
+      "id": 154,
+      "categoryId": 10,
+      "name": "Bedsheet",
+      "sortOrder": 15,
+      "isOther": false
+    },
+    {
+      "id": 155,
+      "categoryId": 10,
+      "name": "Other",
+      "sortOrder": 16,
+      "isOther": true
+    },
+    {
+      "id": 156,
+      "categoryId": 11,
+      "name": "Football",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 157,
+      "categoryId": 11,
+      "name": "Cricket Bat",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 158,
+      "categoryId": 11,
+      "name": "Cricket Ball",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 159,
+      "categoryId": 11,
+      "name": "Badminton Racket",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 160,
+      "categoryId": 11,
+      "name": "Shuttlecock",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 161,
+      "categoryId": 11,
+      "name": "Tennis Racket",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 162,
+      "categoryId": 11,
+      "name": "Tennis Ball",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 163,
+      "categoryId": 11,
+      "name": "Basketball",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 164,
+      "categoryId": 11,
+      "name": "Volleyball",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 165,
+      "categoryId": 11,
+      "name": "Table Tennis Bat",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 166,
+      "categoryId": 11,
+      "name": "Table Tennis Ball",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 167,
+      "categoryId": 11,
+      "name": "Hockey Stick",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 168,
+      "categoryId": 11,
+      "name": "Baseball Glove",
+      "sortOrder": 13,
+      "isOther": false
+    },
+    {
+      "id": 169,
+      "categoryId": 11,
+      "name": "Yoga Mat",
+      "sortOrder": 14,
+      "isOther": false
+    },
+    {
+      "id": 170,
+      "categoryId": 11,
+      "name": "Dumbbell",
+      "sortOrder": 15,
+      "isOther": false
+    },
+    {
+      "id": 171,
+      "categoryId": 11,
+      "name": "Skipping Rope",
+      "sortOrder": 16,
+      "isOther": false
+    },
+    {
+      "id": 172,
+      "categoryId": 11,
+      "name": "Gym Glove",
+      "sortOrder": 17,
+      "isOther": false
+    },
+    {
+      "id": 173,
+      "categoryId": 11,
+      "name": "Other",
+      "sortOrder": 18,
+      "isOther": true
+    },
+    {
+      "id": 174,
+      "categoryId": 12,
+      "name": "Screwdriver",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 175,
+      "categoryId": 12,
+      "name": "Wrench",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 176,
+      "categoryId": 12,
+      "name": "Hammer",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 177,
+      "categoryId": 12,
+      "name": "Pliers",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 178,
+      "categoryId": 12,
+      "name": "Measuring Tape",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 179,
+      "categoryId": 12,
+      "name": "Spirit Level",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 180,
+      "categoryId": 12,
+      "name": "Drill",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 181,
+      "categoryId": 12,
+      "name": "Tool Kit",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 182,
+      "categoryId": 12,
+      "name": "Utility Knife",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 183,
+      "categoryId": 12,
+      "name": "Allen Key",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 184,
+      "categoryId": 12,
+      "name": "Handsaw",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 185,
+      "categoryId": 12,
+      "name": "Other",
+      "sortOrder": 12,
+      "isOther": true
+    },
+    {
+      "id": 186,
+      "categoryId": 13,
+      "name": "Medicine Bottle",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 187,
+      "categoryId": 13,
+      "name": "Medicine Packet",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 188,
+      "categoryId": 13,
+      "name": "Pill Organizer",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 189,
+      "categoryId": 13,
+      "name": "Thermometer",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 190,
+      "categoryId": 13,
+      "name": "Blood Pressure Monitor",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 191,
+      "categoryId": 13,
+      "name": "Glucose Meter",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 192,
+      "categoryId": 13,
+      "name": "Inhaler",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 193,
+      "categoryId": 13,
+      "name": "Hearing Aid",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 194,
+      "categoryId": 13,
+      "name": "First Aid Kit",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 195,
+      "categoryId": 13,
+      "name": "Crutch",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 196,
+      "categoryId": 13,
+      "name": "Walking Stick",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 197,
+      "categoryId": 13,
+      "name": "Medical Brace",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 198,
+      "categoryId": 13,
+      "name": "Nebulizer",
+      "sortOrder": 13,
+      "isOther": false
+    },
+    {
+      "id": 199,
+      "categoryId": 13,
+      "name": "Pulse Oximeter",
+      "sortOrder": 14,
+      "isOther": false
+    },
+    {
+      "id": 200,
+      "categoryId": 13,
+      "name": "Wheelchair",
+      "sortOrder": 15,
+      "isOther": false
+    },
+    {
+      "id": 201,
+      "categoryId": 13,
+      "name": "Other",
+      "sortOrder": 16,
+      "isOther": true
+    },
+    {
+      "id": 202,
+      "categoryId": 14,
+      "name": "Toy",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 203,
+      "categoryId": 14,
+      "name": "Doll",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 204,
+      "categoryId": 14,
+      "name": "Teddy Bear",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 205,
+      "categoryId": 14,
+      "name": "Toy Car",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 206,
+      "categoryId": 14,
+      "name": "Board Game",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 207,
+      "categoryId": 14,
+      "name": "Puzzle",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 208,
+      "categoryId": 14,
+      "name": "Playing Cards",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 209,
+      "categoryId": 14,
+      "name": "Video Game Disc",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 210,
+      "categoryId": 14,
+      "name": "Game Cartridge",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 211,
+      "categoryId": 14,
+      "name": "Building Block Set",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 212,
+      "categoryId": 14,
+      "name": "Action Figure",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 213,
+      "categoryId": 14,
+      "name": "Yo-yo",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 214,
+      "categoryId": 14,
+      "name": "Other",
+      "sortOrder": 13,
+      "isOther": true
+    },
+    {
+      "id": 215,
+      "categoryId": 15,
+      "name": "Guitar",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 216,
+      "categoryId": 15,
+      "name": "Electronic Keyboard",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 217,
+      "categoryId": 15,
+      "name": "Flute",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 218,
+      "categoryId": 15,
+      "name": "Violin",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 219,
+      "categoryId": 15,
+      "name": "Drum",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 220,
+      "categoryId": 15,
+      "name": "Harmonica",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 221,
+      "categoryId": 15,
+      "name": "Microphone",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 222,
+      "categoryId": 15,
+      "name": "Musical Tuner",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 223,
+      "categoryId": 15,
+      "name": "Music Stand",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 224,
+      "categoryId": 15,
+      "name": "Guitar Pick",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 225,
+      "categoryId": 15,
+      "name": "Guitar Strap",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 226,
+      "categoryId": 15,
+      "name": "Instrument Case",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 227,
+      "categoryId": 15,
+      "name": "Other",
+      "sortOrder": 13,
+      "isOther": true
+    },
+    {
+      "id": 228,
+      "categoryId": 16,
+      "name": "Helmet",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 229,
+      "categoryId": 16,
+      "name": "Number Plate",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 230,
+      "categoryId": 16,
+      "name": "Car Cover",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 231,
+      "categoryId": 16,
+      "name": "Car Mat",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 232,
+      "categoryId": 16,
+      "name": "Side Mirror",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 233,
+      "categoryId": 16,
+      "name": "Dashboard Camera",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 234,
+      "categoryId": 16,
+      "name": "Tire Inflator",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 235,
+      "categoryId": 16,
+      "name": "GPS Navigator",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 236,
+      "categoryId": 16,
+      "name": "Jump Starter",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 237,
+      "categoryId": 16,
+      "name": "Other",
+      "sortOrder": 10,
+      "isOther": true
+    },
+    {
+      "id": 238,
+      "categoryId": 17,
+      "name": "Baby Bottle",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 239,
+      "categoryId": 17,
+      "name": "Baby Bag",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 240,
+      "categoryId": 17,
+      "name": "Stroller",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 241,
+      "categoryId": 17,
+      "name": "Pacifier",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 242,
+      "categoryId": 17,
+      "name": "Baby Blanket",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 243,
+      "categoryId": 17,
+      "name": "Baby Clothing",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 244,
+      "categoryId": 17,
+      "name": "Baby Toy",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 245,
+      "categoryId": 17,
+      "name": "Baby Bib",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 246,
+      "categoryId": 17,
+      "name": "Baby Carrier",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 247,
+      "categoryId": 17,
+      "name": "Diaper",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 248,
+      "categoryId": 17,
+      "name": "Other",
+      "sortOrder": 11,
+      "isOther": true
+    },
+    {
+      "id": 249,
+      "categoryId": 18,
+      "name": "Comb",
+      "sortOrder": 1,
+      "isOther": false
+    },
+    {
+      "id": 250,
+      "categoryId": 18,
+      "name": "Hairbrush",
+      "sortOrder": 2,
+      "isOther": false
+    },
+    {
+      "id": 251,
+      "categoryId": 18,
+      "name": "Hair Clip",
+      "sortOrder": 3,
+      "isOther": false
+    },
+    {
+      "id": 252,
+      "categoryId": 18,
+      "name": "Hairband",
+      "sortOrder": 4,
+      "isOther": false
+    },
+    {
+      "id": 253,
+      "categoryId": 18,
+      "name": "Hair Tie",
+      "sortOrder": 5,
+      "isOther": false
+    },
+    {
+      "id": 254,
+      "categoryId": 18,
+      "name": "Makeup Kit",
+      "sortOrder": 6,
+      "isOther": false
+    },
+    {
+      "id": 255,
+      "categoryId": 18,
+      "name": "Lipstick",
+      "sortOrder": 7,
+      "isOther": false
+    },
+    {
+      "id": 256,
+      "categoryId": 18,
+      "name": "Perfume",
+      "sortOrder": 8,
+      "isOther": false
+    },
+    {
+      "id": 257,
+      "categoryId": 18,
+      "name": "Cosmetic Pouch",
+      "sortOrder": 9,
+      "isOther": false
+    },
+    {
+      "id": 258,
+      "categoryId": 18,
+      "name": "Toothbrush",
+      "sortOrder": 10,
+      "isOther": false
+    },
+    {
+      "id": 259,
+      "categoryId": 18,
+      "name": "Toothpaste",
+      "sortOrder": 11,
+      "isOther": false
+    },
+    {
+      "id": 260,
+      "categoryId": 18,
+      "name": "Toiletry Bag",
+      "sortOrder": 12,
+      "isOther": false
+    },
+    {
+      "id": 261,
+      "categoryId": 18,
+      "name": "Razor",
+      "sortOrder": 13,
+      "isOther": false
+    },
+    {
+      "id": 262,
+      "categoryId": 18,
+      "name": "Nail Clipper",
+      "sortOrder": 14,
+      "isOther": false
+    },
+    {
+      "id": 263,
+      "categoryId": 18,
+      "name": "Hair Dryer",
+      "sortOrder": 15,
+      "isOther": false
+    },
+    {
+      "id": 264,
+      "categoryId": 18,
+      "name": "Deodorant",
+      "sortOrder": 16,
+      "isOther": false
+    },
+    {
+      "id": 265,
+      "categoryId": 18,
+      "name": "Nail Polish",
+      "sortOrder": 17,
+      "isOther": false
+    },
+    {
+      "id": 266,
+      "categoryId": 18,
+      "name": "Makeup Brush",
+      "sortOrder": 18,
+      "isOther": false
+    },
+    {
+      "id": 267,
+      "categoryId": 18,
+      "name": "Soap Case",
+      "sortOrder": 19,
+      "isOther": false
+    },
+    {
+      "id": 268,
+      "categoryId": 18,
+      "name": "Shaving Kit",
+      "sortOrder": 20,
+      "isOther": false
+    },
+    {
+      "id": 269,
+      "categoryId": 18,
+      "name": "Hand Sanitizer",
+      "sortOrder": 21,
+      "isOther": false
+    },
+    {
+      "id": 270,
+      "categoryId": 18,
+      "name": "Face Mask",
+      "sortOrder": 22,
+      "isOther": false
+    },
+    {
+      "id": 271,
+      "categoryId": 18,
+      "name": "Other",
+      "sortOrder": 23,
+      "isOther": true
+    },
+    {
+      "id": 272,
+      "categoryId": 19,
+      "name": "Other",
+      "sortOrder": 1,
+      "isOther": true
+    }
+  ]
+}

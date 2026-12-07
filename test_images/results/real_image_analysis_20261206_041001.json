@@ -1,0 +1,302 @@
+{
+  "status": "completed",
+  "pair_csv": "D:\\LostLink\\test_images\\results\\real_image_pairs_20261206_040259.csv",
+  "ranking_csv": "D:\\LostLink\\test_images\\results\\real_image_rankings_20261206_040259.csv",
+  "total_pairs": 792,
+  "positive_pairs": 33,
+  "negative_pairs": 759,
+  "positive_prevalence": 0.041666666666666664,
+  "features": {
+    "global_similarity": {
+      "auc": 0.996407,
+      "average_precision": 0.936734,
+      "best_f1_threshold": {
+        "threshold": 0.605705,
+        "tp": 27,
+        "fp": 3,
+        "fn": 6,
+        "tn": 756,
+        "precision": 0.9,
+        "recall": 0.818182,
+        "specificity": 0.996047,
+        "f1": 0.857143
+      },
+      "best_youden_threshold": {
+        "threshold": 0.48766,
+        "tp": 33,
+        "fp": 19,
+        "fn": 0,
+        "tn": 740,
+        "precision": 0.634615,
+        "recall": 1.0,
+        "specificity": 0.974967,
+        "f1": 0.776471
+      },
+      "positive_mean": 0.735348,
+      "negative_mean": 0.175955
+    },
+    "local_similarity": {
+      "auc": 0.981555,
+      "average_precision": 0.78179,
+      "best_f1_threshold": {
+        "threshold": 0.790318,
+        "tp": 26,
+        "fp": 18,
+        "fn": 7,
+        "tn": 741,
+        "precision": 0.590909,
+        "recall": 0.787879,
+        "specificity": 0.976285,
+        "f1": 0.675325
+      },
+      "best_youden_threshold": {
+        "threshold": 0.752371,
+        "tp": 31,
+        "fp": 52,
+        "fn": 2,
+        "tn": 707,
+        "precision": 0.373494,
+        "recall": 0.939394,
+        "specificity": 0.931489,
+        "f1": 0.534483
+      },
+      "positive_mean": 0.844367,
+      "negative_mean": 0.665345
+    },
+    "patch_match_coverage": {
+      "auc": 0.958997,
+      "average_precision": 0.753906,
+      "best_f1_threshold": {
+        "threshold": 0.911133,
+        "tp": 19,
+        "fp": 1,
+        "fn": 14,
+        "tn": 758,
+        "precision": 0.95,
+        "recall": 0.575758,
+        "specificity": 0.998682,
+        "f1": 0.716981
+      },
+      "best_youden_threshold": {
+        "threshold": 0.798828,
+        "tp": 27,
+        "fp": 33,
+        "fn": 6,
+        "tn": 726,
+        "precision": 0.45,
+        "recall": 0.818182,
+        "specificity": 0.956522,
+        "f1": 0.580645
+      },
+      "positive_mean": 0.888376,
+      "negative_mean": 0.583102
+    }
+  },
+  "ranking_by_feature": {
+    "global_similarity": {
+      "lost_items_with_positive": 11,
+      "lost_items_without_positive": 11,
+      "top1_positive": 11,
+      "top1_accuracy": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "unmatched_top_candidates": [
+        {
+          "lost_file": "29.1.jpeg",
+          "top_found_file": "30.1.jpeg",
+          "top_score": 0.43819543719291687
+        },
+        {
+          "lost_file": "29.2.jpeg",
+          "top_found_file": "30.1.jpeg",
+          "top_score": 0.4733535349369049
+        },
+        {
+          "lost_file": "29.3.jpeg",
+          "top_found_file": "30.3.jpeg",
+          "top_score": 0.6560894250869751
+        },
+        {
+          "lost_file": "36.5.jpeg",
+          "top_found_file": "23.1.jpeg",
+          "top_score": 0.6096541881561279
+        },
+        {
+          "lost_file": "36.6.jpeg",
+          "top_found_file": "23.1.jpeg",
+          "top_score": 0.5560727119445801
+        },
+        {
+          "lost_file": "42.1.jpeg",
+          "top_found_file": "35.3.jpeg",
+          "top_score": 0.2935076355934143
+        },
+        {
+          "lost_file": "42.2.jpeg",
+          "top_found_file": "35.3.jpeg",
+          "top_score": 0.27612167596817017
+        },
+        {
+          "lost_file": "42.3.jpeg",
+          "top_found_file": "35.3.jpeg",
+          "top_score": 0.33301830291748047
+        },
+        {
+          "lost_file": "54.3.jpeg",
+          "top_found_file": "55.3.jpeg",
+          "top_score": 0.5315142869949341
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "top_found_file": "55.2.jpeg",
+          "top_score": 0.5107314586639404
+        },
+        {
+          "lost_file": "56.5.jpeg",
+          "top_found_file": "55.2.jpeg",
+          "top_score": 0.38750767707824707
+        }
+      ]
+    },
+    "local_similarity": {
+      "lost_items_with_positive": 11,
+      "lost_items_without_positive": 11,
+      "top1_positive": 11,
+      "top1_accuracy": 1.0,
+      "mean_reciprocal_rank": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "unmatched_top_candidates": [
+        {
+          "lost_file": "29.1.jpeg",
+          "top_found_file": "30.2.jpeg",
+          "top_score": 0.7248966693878174
+        },
+        {
+          "lost_file": "29.2.jpeg",
+          "top_found_file": "30.2.jpeg",
+          "top_score": 0.7455863952636719
+        },
+        {
+          "lost_file": "29.3.jpeg",
+          "top_found_file": "30.3.jpeg",
+          "top_score": 0.7880344390869141
+        },
+        {
+          "lost_file": "36.5.jpeg",
+          "top_found_file": "35.1.jpeg",
+          "top_score": 0.8447302579879761
+        },
+        {
+          "lost_file": "36.6.jpeg",
+          "top_found_file": "23.1.jpeg",
+          "top_score": 0.7973779439926147
+        },
+        {
+          "lost_file": "42.1.jpeg",
+          "top_found_file": "23.1.jpeg",
+          "top_score": 0.7414227724075317
+        },
+        {
+          "lost_file": "42.2.jpeg",
+          "top_found_file": "20.5.jpeg",
+          "top_score": 0.7115495800971985
+        },
+        {
+          "lost_file": "42.3.jpeg",
+          "top_found_file": "35.1.jpeg",
+          "top_score": 0.7584770917892456
+        },
+        {
+          "lost_file": "54.3.jpeg",
+          "top_found_file": "55.1.jpeg",
+          "top_score": 0.8299597501754761
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "top_found_file": "55.2.jpeg",
+          "top_score": 0.7759772539138794
+        },
+        {
+          "lost_file": "56.5.jpeg",
+          "top_found_file": "55.1.jpeg",
+          "top_score": 0.839618444442749
+        }
+      ]
+    },
+    "patch_match_coverage": {
+      "lost_items_with_positive": 11,
+      "lost_items_without_positive": 11,
+      "top1_positive": 10,
+      "top1_accuracy": 0.9090909090909091,
+      "mean_reciprocal_rank": 0.9545454545454546,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "unmatched_top_candidates": [
+        {
+          "lost_file": "29.1.jpeg",
+          "top_found_file": "53.3.jpeg",
+          "top_score": 0.65234375
+        },
+        {
+          "lost_file": "29.2.jpeg",
+          "top_found_file": "53.3.jpeg",
+          "top_score": 0.625
+        },
+        {
+          "lost_file": "29.3.jpeg",
+          "top_found_file": "30.3.jpeg",
+          "top_score": 0.84765625
+        },
+        {
+          "lost_file": "36.5.jpeg",
+          "top_found_file": "35.1.jpeg",
+          "top_score": 0.94140625
+        },
+        {
+          "lost_file": "36.6.jpeg",
+          "top_found_file": "23.1.jpeg",
+          "top_score": 0.8359375
+        },
+        {
+          "lost_file": "42.1.jpeg",
+          "top_found_file": "23.1.jpeg",
+          "top_score": 0.75
+        },
+        {
+          "lost_file": "42.2.jpeg",
+          "top_found_file": "35.3.jpeg",
+          "top_score": 0.673828125
+        },
+        {
+          "lost_file": "42.3.jpeg",
+          "top_found_file": "35.1.jpeg",
+          "top_score": 0.759765625
+        },
+        {
+          "lost_file": "54.3.jpeg",
+          "top_found_file": "55.1.jpeg",
+          "top_score": 0.859375
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "top_found_file": "55.3.jpeg",
+          "top_score": 0.818359375
+        },
+        {
+          "lost_file": "56.5.jpeg",
+          "top_found_file": "55.1.jpeg",
+          "top_score": 0.861328125
+        }
+      ]
+    }
+  },
+  "interpretation_notes": [
+    "Threshold metrics are measured on this same dataset.",
+    "They are exploratory and not an independent validation result.",
+    "Average precision is sensitive to the positive/negative class ratio.",
+    "Filename item IDs define the pair labels.",
+    "DINOv2 features are not calibrated MIRA-Net inputs."
+  ]
+}

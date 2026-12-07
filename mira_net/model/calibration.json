@@ -1,0 +1,24 @@
+{
+  "method": "Mode-specific Platt scaling fit on Validation only",
+  "global_fallback": {
+    "coefficient": 0.9654285963352628,
+    "intercept": -1.593913388557727
+  },
+  "by_image_mode": {
+    "image_present": {
+      "coefficient": 0.9576905401182924,
+      "intercept": -1.522416233752142,
+      "rows": 85500,
+      "positive_rows": 5700,
+      "validation_prevalence": 0.06666666666666667
+    },
+    "no_image": {
+      "coefficient": 1.0047995321719454,
+      "intercept": -1.6825245507093023,
+      "rows": 28500,
+      "positive_rows": 1900,
+      "validation_prevalence": 0.06666666666666667
+    }
+  },
+  "ranking_uses": "raw model logits"
+}

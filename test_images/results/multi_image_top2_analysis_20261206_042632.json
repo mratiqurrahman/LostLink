@@ -1,0 +1,3536 @@
+{
+  "method": "Greedy top-2 unique image pairs per Lost-Found item pair",
+  "source_csv": "D:\\LostLink\\test_images\\results\\real_image_pairs_20261206_040259.csv",
+  "total_image_pairs": 792,
+  "total_item_pairs": 144,
+  "positive_item_pairs": 7,
+  "negative_item_pairs": 137,
+  "top2_positive_mean": 0.8092118501663208,
+  "top2_negative_mean": 0.21629982070154408,
+  "best_f1_threshold_same_dataset": {
+    "threshold": 0.6705867946147919,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "tn": 137,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "ranking": {
+    "lost_items_with_positive": 7,
+    "lost_items_without_positive": 5,
+    "top1_positive_count": 7,
+    "top1_accuracy": 1.0,
+    "mean_reciprocal_rank": 1.0,
+    "items": [
+      {
+        "lost_item_id": "1",
+        "has_positive_candidate": true,
+        "best_positive_rank": 1,
+        "top_candidates": [
+          {
+            "lost_item_id": "1",
+            "found_item_id": "1",
+            "label": "Positive",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.9833175539970398,
+            "selected_pairs": [
+              {
+                "lost_file": "1.5.jpg",
+                "found_file": "1.1.jpg",
+                "score": 1.0,
+                "pair_type": "Positive"
+              },
+              {
+                "lost_file": "1.4.jpg",
+                "found_file": "1.2.jpg",
+                "score": 0.9666351079940796,
+                "pair_type": "Positive"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "1",
+            "found_item_id": "53",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.17252320796251297,
+            "selected_pairs": [
+              {
+                "lost_file": "1.5.jpg",
+                "found_file": "53.1.jpeg",
+                "score": 0.19867751002311707,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "1.4.jpg",
+                "found_file": "53.3.jpeg",
+                "score": 0.14636890590190887,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "1",
+            "found_item_id": "6",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.12565656565129757,
+            "selected_pairs": [
+              {
+                "lost_file": "1.5.jpg",
+                "found_file": "6.2.jpg",
+                "score": 0.20139330625534058,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "1.4.jpg",
+                "found_file": "6.1.jpg",
+                "score": 0.04991982504725456,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "18",
+        "has_positive_candidate": true,
+        "best_positive_rank": 1,
+        "top_candidates": [
+          {
+            "lost_item_id": "18",
+            "found_item_id": "18",
+            "label": "Positive",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.7684673368930817,
+            "selected_pairs": [
+              {
+                "lost_file": "18.5.jpg",
+                "found_file": "18.2.jpg",
+                "score": 0.8156967163085938,
+                "pair_type": "Positive"
+              },
+              {
+                "lost_file": "18.4.jpg",
+                "found_file": "18.1.jpg",
+                "score": 0.7212379574775696,
+                "pair_type": "Positive"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "18",
+            "found_item_id": "55",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.28899750113487244,
+            "selected_pairs": [
+              {
+                "lost_file": "18.4.jpg",
+                "found_file": "55.1.jpeg",
+                "score": 0.30525776743888855,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "18.5.jpg",
+                "found_file": "55.3.jpeg",
+                "score": 0.2727372348308563,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "18",
+            "found_item_id": "53",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.2614388093352318,
+            "selected_pairs": [
+              {
+                "lost_file": "18.4.jpg",
+                "found_file": "53.2.jpeg",
+                "score": 0.30445823073387146,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "18.5.jpg",
+                "found_file": "53.3.jpeg",
+                "score": 0.2184193879365921,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "2",
+        "has_positive_candidate": true,
+        "best_positive_rank": 1,
+        "top_candidates": [
+          {
+            "lost_item_id": "2",
+            "found_item_id": "2",
+            "label": "Positive",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.7478763461112976,
+            "selected_pairs": [
+              {
+                "lost_file": "2.5.jpg",
+                "found_file": "2.2.jpg",
+                "score": 0.7478763461112976,
+                "pair_type": "Positive"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "2",
+            "found_item_id": "6",
+            "label": "Negative",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.41736507415771484,
+            "selected_pairs": [
+              {
+                "lost_file": "2.5.jpg",
+                "found_file": "6.3.jpg",
+                "score": 0.41736507415771484,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "2",
+            "found_item_id": "35",
+            "label": "Negative",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.34422045946121216,
+            "selected_pairs": [
+              {
+                "lost_file": "2.5.jpg",
+                "found_file": "35.1.jpeg",
+                "score": 0.34422045946121216,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "20",
+        "has_positive_candidate": true,
+        "best_positive_rank": 1,
+        "top_candidates": [
+          {
+            "lost_item_id": "20",
+            "found_item_id": "20",
+            "label": "Positive",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.8176868557929993,
+            "selected_pairs": [
+              {
+                "lost_file": "20.6.jpeg",
+                "found_file": "20.5.jpeg",
+                "score": 0.8553416132926941,
+                "pair_type": "Positive"
+              },
+              {
+                "lost_file": "20.7.jpeg",
+                "found_file": "20.3.jpeg",
+                "score": 0.7800320982933044,
+                "pair_type": "Positive"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "20",
+            "found_item_id": "39",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.3773951008915901,
+            "selected_pairs": [
+              {
+                "lost_file": "20.7.jpeg",
+                "found_file": "39.4.jpeg",
+                "score": 0.5231028199195862,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "20.6.jpeg",
+                "found_file": "39.5.jpeg",
+                "score": 0.23168738186359406,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "20",
+            "found_item_id": "35",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.30491501837968826,
+            "selected_pairs": [
+              {
+                "lost_file": "20.7.jpeg",
+                "found_file": "35.1.jpeg",
+                "score": 0.3842014670372009,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "20.6.jpeg",
+                "found_file": "35.2.jpeg",
+                "score": 0.2256285697221756,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "23",
+        "has_positive_candidate": true,
+        "best_positive_rank": 1,
+        "top_candidates": [
+          {
+            "lost_item_id": "23",
+            "found_item_id": "23",
+            "label": "Positive",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.9074884653091431,
+            "selected_pairs": [
+              {
+                "lost_file": "23.4.jpeg",
+                "found_file": "23.3.jpeg",
+                "score": 0.9074884653091431,
+                "pair_type": "Positive"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "23",
+            "found_item_id": "35",
+            "label": "Negative",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.655864953994751,
+            "selected_pairs": [
+              {
+                "lost_file": "23.4.jpeg",
+                "found_file": "35.1.jpeg",
+                "score": 0.655864953994751,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "23",
+            "found_item_id": "39",
+            "label": "Negative",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.4007781445980072,
+            "selected_pairs": [
+              {
+                "lost_file": "23.4.jpeg",
+                "found_file": "39.5.jpeg",
+                "score": 0.4007781445980072,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "29",
+        "has_positive_candidate": false,
+        "best_positive_rank": null,
+        "top_candidates": [
+          {
+            "lost_item_id": "29",
+            "found_item_id": "30",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.56472148001194,
+            "selected_pairs": [
+              {
+                "lost_file": "29.3.jpeg",
+                "found_file": "30.3.jpeg",
+                "score": 0.6560894250869751,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "29.2.jpeg",
+                "found_file": "30.1.jpeg",
+                "score": 0.4733535349369049,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "29",
+            "found_item_id": "39",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.23739533871412277,
+            "selected_pairs": [
+              {
+                "lost_file": "29.1.jpeg",
+                "found_file": "39.5.jpeg",
+                "score": 0.2875967025756836,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "29.3.jpeg",
+                "found_file": "39.4.jpeg",
+                "score": 0.18719397485256195,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "29",
+            "found_item_id": "35",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.20484913140535355,
+            "selected_pairs": [
+              {
+                "lost_file": "29.3.jpeg",
+                "found_file": "35.3.jpeg",
+                "score": 0.22454577684402466,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "29.1.jpeg",
+                "found_file": "35.2.jpeg",
+                "score": 0.18515248596668243,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "3",
+        "has_positive_candidate": true,
+        "best_positive_rank": 1,
+        "top_candidates": [
+          {
+            "lost_item_id": "3",
+            "found_item_id": "3",
+            "label": "Positive",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.6705867946147919,
+            "selected_pairs": [
+              {
+                "lost_file": "3.1.jpg",
+                "found_file": "3.4.jpg",
+                "score": 0.8345916867256165,
+                "pair_type": "Positive"
+              },
+              {
+                "lost_file": "3.2.jpg",
+                "found_file": "3.3.jpg",
+                "score": 0.5065819025039673,
+                "pair_type": "Positive"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "3",
+            "found_item_id": "30",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.32300736010074615,
+            "selected_pairs": [
+              {
+                "lost_file": "3.1.jpg",
+                "found_file": "30.2.jpeg",
+                "score": 0.3410033583641052,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "3.2.jpg",
+                "found_file": "30.3.jpeg",
+                "score": 0.3050113618373871,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "3",
+            "found_item_id": "2",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.3001207113265991,
+            "selected_pairs": [
+              {
+                "lost_file": "3.1.jpg",
+                "found_file": "2.4.jpg",
+                "score": 0.34622371196746826,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "3.2.jpg",
+                "found_file": "2.2.jpg",
+                "score": 0.25401771068573,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "36",
+        "has_positive_candidate": false,
+        "best_positive_rank": null,
+        "top_candidates": [
+          {
+            "lost_item_id": "36",
+            "found_item_id": "23",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.5644055902957916,
+            "selected_pairs": [
+              {
+                "lost_file": "36.5.jpeg",
+                "found_file": "23.1.jpeg",
+                "score": 0.6096541881561279,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "36.6.jpeg",
+                "found_file": "23.2.jpeg",
+                "score": 0.5191569924354553,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "36",
+            "found_item_id": "35",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.5424450933933258,
+            "selected_pairs": [
+              {
+                "lost_file": "36.5.jpeg",
+                "found_file": "35.1.jpeg",
+                "score": 0.603401780128479,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "36.6.jpeg",
+                "found_file": "35.2.jpeg",
+                "score": 0.4814884066581726,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "36",
+            "found_item_id": "55",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.4252251088619232,
+            "selected_pairs": [
+              {
+                "lost_file": "36.6.jpeg",
+                "found_file": "55.1.jpeg",
+                "score": 0.4428193271160126,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "36.5.jpeg",
+                "found_file": "55.2.jpeg",
+                "score": 0.40763089060783386,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "42",
+        "has_positive_candidate": false,
+        "best_positive_rank": null,
+        "top_candidates": [
+          {
+            "lost_item_id": "42",
+            "found_item_id": "35",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.3087715208530426,
+            "selected_pairs": [
+              {
+                "lost_file": "42.3.jpeg",
+                "found_file": "35.3.jpeg",
+                "score": 0.33301830291748047,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "42.1.jpeg",
+                "found_file": "35.1.jpeg",
+                "score": 0.28452473878860474,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "42",
+            "found_item_id": "3",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.2720898538827896,
+            "selected_pairs": [
+              {
+                "lost_file": "42.3.jpeg",
+                "found_file": "3.4.jpg",
+                "score": 0.29517489671707153,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "42.1.jpeg",
+                "found_file": "3.5.jpg",
+                "score": 0.2490048110485077,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "42",
+            "found_item_id": "2",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.24963880330324173,
+            "selected_pairs": [
+              {
+                "lost_file": "42.1.jpeg",
+                "found_file": "2.4.jpg",
+                "score": 0.2779506742954254,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "42.3.jpeg",
+                "found_file": "2.2.jpg",
+                "score": 0.22132693231105804,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "54",
+        "has_positive_candidate": false,
+        "best_positive_rank": null,
+        "top_candidates": [
+          {
+            "lost_item_id": "54",
+            "found_item_id": "55",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.5211228728294373,
+            "selected_pairs": [
+              {
+                "lost_file": "54.3.jpeg",
+                "found_file": "55.3.jpeg",
+                "score": 0.5315142869949341,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "54.4.jpeg",
+                "found_file": "55.2.jpeg",
+                "score": 0.5107314586639404,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "54",
+            "found_item_id": "35",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.2812936007976532,
+            "selected_pairs": [
+              {
+                "lost_file": "54.3.jpeg",
+                "found_file": "35.1.jpeg",
+                "score": 0.3123629093170166,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "54.4.jpeg",
+                "found_file": "35.3.jpeg",
+                "score": 0.2502242922782898,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "54",
+            "found_item_id": "2",
+            "label": "Negative",
+            "selected_pair_count": 2,
+            "top2_average_global_similarity": 0.2423117384314537,
+            "selected_pairs": [
+              {
+                "lost_file": "54.4.jpeg",
+                "found_file": "2.4.jpg",
+                "score": 0.2751252055168152,
+                "pair_type": "Negative"
+              },
+              {
+                "lost_file": "54.3.jpeg",
+                "found_file": "2.2.jpg",
+                "score": 0.20949827134609222,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "56",
+        "has_positive_candidate": false,
+        "best_positive_rank": null,
+        "top_candidates": [
+          {
+            "lost_item_id": "56",
+            "found_item_id": "55",
+            "label": "Negative",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.38750767707824707,
+            "selected_pairs": [
+              {
+                "lost_file": "56.5.jpeg",
+                "found_file": "55.2.jpeg",
+                "score": 0.38750767707824707,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "56",
+            "found_item_id": "18",
+            "label": "Negative",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.3786317706108093,
+            "selected_pairs": [
+              {
+                "lost_file": "56.5.jpeg",
+                "found_file": "18.1.jpg",
+                "score": 0.3786317706108093,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "56",
+            "found_item_id": "53",
+            "label": "Negative",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.33336859941482544,
+            "selected_pairs": [
+              {
+                "lost_file": "56.5.jpeg",
+                "found_file": "53.3.jpeg",
+                "score": 0.33336859941482544,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "lost_item_id": "6",
+        "has_positive_candidate": true,
+        "best_positive_rank": 1,
+        "top_candidates": [
+          {
+            "lost_item_id": "6",
+            "found_item_id": "6",
+            "label": "Positive",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.7690595984458923,
+            "selected_pairs": [
+              {
+                "lost_file": "6.4.jpg",
+                "found_file": "6.2.jpg",
+                "score": 0.7690595984458923,
+                "pair_type": "Positive"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "6",
+            "found_item_id": "35",
+            "label": "Negative",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.4682186543941498,
+            "selected_pairs": [
+              {
+                "lost_file": "6.4.jpg",
+                "found_file": "35.1.jpeg",
+                "score": 0.4682186543941498,
+                "pair_type": "Negative"
+              }
+            ]
+          },
+          {
+            "lost_item_id": "6",
+            "found_item_id": "2",
+            "label": "Negative",
+            "selected_pair_count": 1,
+            "top2_average_global_similarity": 0.44569024443626404,
+            "selected_pairs": [
+              {
+                "lost_file": "6.4.jpg",
+                "found_file": "2.4.jpg",
+                "score": 0.44569024443626404,
+                "pair_type": "Negative"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "item_pair_details": [
+    {
+      "lost_item_id": "1",
+      "found_item_id": "1",
+      "label": "Positive",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.9833175539970398,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "1.1.jpg",
+          "score": 1.0,
+          "pair_type": "Positive"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "1.2.jpg",
+          "score": 0.9666351079940796,
+          "pair_type": "Positive"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.10708360746502876,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "18.2.jpg",
+          "score": 0.14693252742290497,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "18.3.jpg",
+          "score": 0.06723468750715256,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.0777042992413044,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "2.4.jpg",
+          "score": 0.10339555889368057,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "2.2.jpg",
+          "score": 0.05201303958892822,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.061787448823451996,
+      "selected_pairs": [
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "20.5.jpeg",
+          "score": 0.09126096218824387,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "20.3.jpeg",
+          "score": 0.032313935458660126,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.10829591006040573,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "23.1.jpeg",
+          "score": 0.1329599916934967,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "23.3.jpeg",
+          "score": 0.08363182842731476,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.11197072267532349,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "3.4.jpg",
+          "score": 0.13111871480941772,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "3.5.jpg",
+          "score": 0.09282273054122925,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.03920489130541682,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "30.2.jpeg",
+          "score": 0.0851859599351883,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "30.3.jpeg",
+          "score": -0.006776177324354649,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.10474061220884323,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "35.3.jpeg",
+          "score": 0.1297347992658615,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "35.2.jpeg",
+          "score": 0.07974642515182495,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.029566613025963306,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "39.5.jpeg",
+          "score": 0.041013117879629135,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "39.4.jpeg",
+          "score": 0.018120108172297478,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.17252320796251297,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "53.1.jpeg",
+          "score": 0.19867751002311707,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "53.3.jpeg",
+          "score": 0.14636890590190887,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.05936837196350098,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "55.1.jpeg",
+          "score": 0.13701696693897247,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "55.3.jpeg",
+          "score": -0.01828022301197052,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "1",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.12565656565129757,
+      "selected_pairs": [
+        {
+          "lost_file": "1.5.jpg",
+          "found_file": "6.2.jpg",
+          "score": 0.20139330625534058,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "1.4.jpg",
+          "found_file": "6.1.jpg",
+          "score": 0.04991982504725456,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.16649914532899857,
+      "selected_pairs": [
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "1.3.jpg",
+          "score": 0.22875186800956726,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "1.1.jpg",
+          "score": 0.10424642264842987,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "18",
+      "label": "Positive",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.7684673368930817,
+      "selected_pairs": [
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "18.2.jpg",
+          "score": 0.8156967163085938,
+          "pair_type": "Positive"
+        },
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "18.1.jpg",
+          "score": 0.7212379574775696,
+          "pair_type": "Positive"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.18470719456672668,
+      "selected_pairs": [
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "2.4.jpg",
+          "score": 0.19868479669094086,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "2.2.jpg",
+          "score": 0.1707295924425125,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.14199137687683105,
+      "selected_pairs": [
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "20.3.jpeg",
+          "score": 0.21293583512306213,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "20.5.jpeg",
+          "score": 0.07104691863059998,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.05301744118332863,
+      "selected_pairs": [
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "23.3.jpeg",
+          "score": 0.0746111199259758,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "23.1.jpeg",
+          "score": 0.03142376244068146,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2113373950123787,
+      "selected_pairs": [
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "3.3.jpg",
+          "score": 0.2486121505498886,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "3.4.jpg",
+          "score": 0.17406263947486877,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.09746763110160828,
+      "selected_pairs": [
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "30.3.jpeg",
+          "score": 0.11180566996335983,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "30.1.jpeg",
+          "score": 0.08312959223985672,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.16093657910823822,
+      "selected_pairs": [
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "35.1.jpeg",
+          "score": 0.1885380893945694,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "35.3.jpeg",
+          "score": 0.13333506882190704,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.10964194126427174,
+      "selected_pairs": [
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "39.4.jpeg",
+          "score": 0.17974580824375153,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "39.5.jpeg",
+          "score": 0.039538074284791946,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2614388093352318,
+      "selected_pairs": [
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "53.2.jpeg",
+          "score": 0.30445823073387146,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "53.3.jpeg",
+          "score": 0.2184193879365921,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.28899750113487244,
+      "selected_pairs": [
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "55.1.jpeg",
+          "score": 0.30525776743888855,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "55.3.jpeg",
+          "score": 0.2727372348308563,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "18",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.1311428938060999,
+      "selected_pairs": [
+        {
+          "lost_file": "18.4.jpg",
+          "found_file": "6.2.jpg",
+          "score": 0.21419362723827362,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "18.5.jpg",
+          "found_file": "6.3.jpg",
+          "score": 0.04809216037392616,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.04600122198462486,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "1.3.jpg",
+          "score": 0.04600122198462486,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.19598913192749023,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "18.1.jpg",
+          "score": 0.19598913192749023,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "2",
+      "label": "Positive",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.7478763461112976,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "2.2.jpg",
+          "score": 0.7478763461112976,
+          "pair_type": "Positive"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.1385589987039566,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "20.5.jpeg",
+          "score": 0.1385589987039566,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.12438593804836273,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "23.1.jpeg",
+          "score": 0.12438593804836273,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.23662541806697845,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "3.3.jpg",
+          "score": 0.23662541806697845,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.19409894943237305,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "30.2.jpeg",
+          "score": 0.19409894943237305,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.34422045946121216,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "35.1.jpeg",
+          "score": 0.34422045946121216,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.2761272192001343,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "39.5.jpeg",
+          "score": 0.2761272192001343,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.10863780230283737,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "53.3.jpeg",
+          "score": 0.10863780230283737,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.19123829901218414,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "55.1.jpeg",
+          "score": 0.19123829901218414,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "2",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.41736507415771484,
+      "selected_pairs": [
+        {
+          "lost_file": "2.5.jpg",
+          "found_file": "6.3.jpg",
+          "score": 0.41736507415771484,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.10968011617660522,
+      "selected_pairs": [
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "1.1.jpg",
+          "score": 0.11572074890136719,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "1.3.jpg",
+          "score": 0.10363948345184326,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.11954345926642418,
+      "selected_pairs": [
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "18.3.jpg",
+          "score": 0.15007057785987854,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "18.2.jpg",
+          "score": 0.08901634067296982,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.08453542180359364,
+      "selected_pairs": [
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "2.4.jpg",
+          "score": 0.12421245127916336,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "2.2.jpg",
+          "score": 0.04485839232802391,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "20",
+      "label": "Positive",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.8176868557929993,
+      "selected_pairs": [
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "20.5.jpeg",
+          "score": 0.8553416132926941,
+          "pair_type": "Positive"
+        },
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "20.3.jpeg",
+          "score": 0.7800320982933044,
+          "pair_type": "Positive"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.25481700152158737,
+      "selected_pairs": [
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "23.1.jpeg",
+          "score": 0.2759007215499878,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "23.2.jpeg",
+          "score": 0.23373328149318695,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.12002033367753029,
+      "selected_pairs": [
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "3.3.jpg",
+          "score": 0.14997756481170654,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "3.4.jpg",
+          "score": 0.09006310254335403,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.11794019490480423,
+      "selected_pairs": [
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "30.1.jpeg",
+          "score": 0.12882940471172333,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "30.2.jpeg",
+          "score": 0.10705098509788513,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.30491501837968826,
+      "selected_pairs": [
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "35.1.jpeg",
+          "score": 0.3842014670372009,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "35.2.jpeg",
+          "score": 0.2256285697221756,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.3773951008915901,
+      "selected_pairs": [
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "39.4.jpeg",
+          "score": 0.5231028199195862,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "39.5.jpeg",
+          "score": 0.23168738186359406,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.10745861008763313,
+      "selected_pairs": [
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "53.3.jpeg",
+          "score": 0.1272854506969452,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "53.1.jpeg",
+          "score": 0.08763176947832108,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.09197896346449852,
+      "selected_pairs": [
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "55.1.jpeg",
+          "score": 0.14005936682224274,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "55.2.jpeg",
+          "score": 0.0438985601067543,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "20",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2992788255214691,
+      "selected_pairs": [
+        {
+          "lost_file": "20.7.jpeg",
+          "found_file": "6.1.jpg",
+          "score": 0.32865622639656067,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "20.6.jpeg",
+          "found_file": "6.2.jpg",
+          "score": 0.26990142464637756,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.10019202530384064,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "1.1.jpg",
+          "score": 0.10019202530384064,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.13428762555122375,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "18.1.jpg",
+          "score": 0.13428762555122375,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.2646161615848541,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "2.4.jpg",
+          "score": 0.2646161615848541,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.3026849031448364,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "20.5.jpeg",
+          "score": 0.3026849031448364,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "23",
+      "label": "Positive",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.9074884653091431,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "23.3.jpeg",
+          "score": 0.9074884653091431,
+          "pair_type": "Positive"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.16699935495853424,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "3.4.jpg",
+          "score": 0.16699935495853424,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.143091082572937,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "30.2.jpeg",
+          "score": 0.143091082572937,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.655864953994751,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "35.1.jpeg",
+          "score": 0.655864953994751,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.4007781445980072,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "39.5.jpeg",
+          "score": 0.4007781445980072,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.2762962579727173,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "53.1.jpeg",
+          "score": 0.2762962579727173,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.2831904888153076,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "55.1.jpeg",
+          "score": 0.2831904888153076,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "23",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.2251775711774826,
+      "selected_pairs": [
+        {
+          "lost_file": "23.4.jpeg",
+          "found_file": "6.2.jpg",
+          "score": 0.2251775711774826,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.05498943664133549,
+      "selected_pairs": [
+        {
+          "lost_file": "29.3.jpeg",
+          "found_file": "1.1.jpg",
+          "score": 0.07235553860664368,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.2.jpeg",
+          "found_file": "1.3.jpg",
+          "score": 0.0376233346760273,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.038832846097648144,
+      "selected_pairs": [
+        {
+          "lost_file": "29.2.jpeg",
+          "found_file": "18.1.jpg",
+          "score": 0.049141108989715576,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.3.jpeg",
+          "found_file": "18.2.jpg",
+          "score": 0.02852458320558071,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.11908163502812386,
+      "selected_pairs": [
+        {
+          "lost_file": "29.3.jpeg",
+          "found_file": "2.4.jpg",
+          "score": 0.15625958144664764,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.1.jpeg",
+          "found_file": "2.2.jpg",
+          "score": 0.08190368860960007,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.15034716576337814,
+      "selected_pairs": [
+        {
+          "lost_file": "29.2.jpeg",
+          "found_file": "20.4.jpeg",
+          "score": 0.15648508071899414,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.1.jpeg",
+          "found_file": "20.5.jpeg",
+          "score": 0.14420925080776215,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.20168596506118774,
+      "selected_pairs": [
+        {
+          "lost_file": "29.1.jpeg",
+          "found_file": "23.1.jpeg",
+          "score": 0.215825155377388,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.3.jpeg",
+          "found_file": "23.2.jpeg",
+          "score": 0.1875467747449875,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.17839521169662476,
+      "selected_pairs": [
+        {
+          "lost_file": "29.1.jpeg",
+          "found_file": "3.4.jpg",
+          "score": 0.20218394696712494,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.3.jpeg",
+          "found_file": "3.5.jpg",
+          "score": 0.15460647642612457,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.56472148001194,
+      "selected_pairs": [
+        {
+          "lost_file": "29.3.jpeg",
+          "found_file": "30.3.jpeg",
+          "score": 0.6560894250869751,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.2.jpeg",
+          "found_file": "30.1.jpeg",
+          "score": 0.4733535349369049,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.20484913140535355,
+      "selected_pairs": [
+        {
+          "lost_file": "29.3.jpeg",
+          "found_file": "35.3.jpeg",
+          "score": 0.22454577684402466,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.1.jpeg",
+          "found_file": "35.2.jpeg",
+          "score": 0.18515248596668243,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.23739533871412277,
+      "selected_pairs": [
+        {
+          "lost_file": "29.1.jpeg",
+          "found_file": "39.5.jpeg",
+          "score": 0.2875967025756836,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.3.jpeg",
+          "found_file": "39.4.jpeg",
+          "score": 0.18719397485256195,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.1851215809583664,
+      "selected_pairs": [
+        {
+          "lost_file": "29.1.jpeg",
+          "found_file": "53.3.jpeg",
+          "score": 0.21863819658756256,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.3.jpeg",
+          "found_file": "53.1.jpeg",
+          "score": 0.15160496532917023,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.029986520297825336,
+      "selected_pairs": [
+        {
+          "lost_file": "29.3.jpeg",
+          "found_file": "55.2.jpeg",
+          "score": 0.03029540926218033,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.1.jpeg",
+          "found_file": "55.1.jpeg",
+          "score": 0.029677631333470345,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "29",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.1669793352484703,
+      "selected_pairs": [
+        {
+          "lost_file": "29.2.jpeg",
+          "found_file": "6.2.jpg",
+          "score": 0.16779831051826477,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "29.1.jpeg",
+          "found_file": "6.1.jpg",
+          "score": 0.16616035997867584,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.14517391845583916,
+      "selected_pairs": [
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "1.1.jpg",
+          "score": 0.17782272398471832,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "1.2.jpg",
+          "score": 0.11252511292695999,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.22709253430366516,
+      "selected_pairs": [
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "18.1.jpg",
+          "score": 0.24281851947307587,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "18.2.jpg",
+          "score": 0.21136654913425446,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.3001207113265991,
+      "selected_pairs": [
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "2.4.jpg",
+          "score": 0.34622371196746826,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "2.2.jpg",
+          "score": 0.25401771068573,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.06589575484395027,
+      "selected_pairs": [
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "20.3.jpeg",
+          "score": 0.10772705078125,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "20.5.jpeg",
+          "score": 0.024064458906650543,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.19313374161720276,
+      "selected_pairs": [
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "23.3.jpeg",
+          "score": 0.21045604348182678,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "23.2.jpeg",
+          "score": 0.17581143975257874,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "3",
+      "label": "Positive",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.6705867946147919,
+      "selected_pairs": [
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "3.4.jpg",
+          "score": 0.8345916867256165,
+          "pair_type": "Positive"
+        },
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "3.3.jpg",
+          "score": 0.5065819025039673,
+          "pair_type": "Positive"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.32300736010074615,
+      "selected_pairs": [
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "30.2.jpeg",
+          "score": 0.3410033583641052,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "30.3.jpeg",
+          "score": 0.3050113618373871,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2958633750677109,
+      "selected_pairs": [
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "35.3.jpeg",
+          "score": 0.3647014796733856,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "35.1.jpeg",
+          "score": 0.22702527046203613,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.1952533945441246,
+      "selected_pairs": [
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "39.5.jpeg",
+          "score": 0.2290143072605133,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "39.4.jpeg",
+          "score": 0.1614924818277359,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.24733097851276398,
+      "selected_pairs": [
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "53.1.jpeg",
+          "score": 0.2880011796951294,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "53.3.jpeg",
+          "score": 0.20666077733039856,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.11438588425517082,
+      "selected_pairs": [
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "55.1.jpeg",
+          "score": 0.14890065789222717,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "55.3.jpeg",
+          "score": 0.07987111061811447,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "3",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2665650248527527,
+      "selected_pairs": [
+        {
+          "lost_file": "3.2.jpg",
+          "found_file": "6.2.jpg",
+          "score": 0.26919376850128174,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "3.1.jpg",
+          "found_file": "6.1.jpg",
+          "score": 0.26393628120422363,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.08178664930164814,
+      "selected_pairs": [
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "1.1.jpg",
+          "score": 0.12337292730808258,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "1.3.jpg",
+          "score": 0.0402003712952137,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2515426427125931,
+      "selected_pairs": [
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "18.1.jpg",
+          "score": 0.2578565180301666,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "18.3.jpg",
+          "score": 0.24522876739501953,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.3595007061958313,
+      "selected_pairs": [
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "2.4.jpg",
+          "score": 0.40431997179985046,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "2.2.jpg",
+          "score": 0.31468144059181213,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.24434912204742432,
+      "selected_pairs": [
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "20.3.jpeg",
+          "score": 0.2719332277774811,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "20.5.jpeg",
+          "score": 0.21676501631736755,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.5644055902957916,
+      "selected_pairs": [
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "23.1.jpeg",
+          "score": 0.6096541881561279,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "23.2.jpeg",
+          "score": 0.5191569924354553,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2392093688249588,
+      "selected_pairs": [
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "3.4.jpg",
+          "score": 0.2407577633857727,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "3.5.jpg",
+          "score": 0.2376609742641449,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.21483617275953293,
+      "selected_pairs": [
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "30.2.jpeg",
+          "score": 0.2425367683172226,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "30.1.jpeg",
+          "score": 0.18713557720184326,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.5424450933933258,
+      "selected_pairs": [
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "35.1.jpeg",
+          "score": 0.603401780128479,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "35.2.jpeg",
+          "score": 0.4814884066581726,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.3556191325187683,
+      "selected_pairs": [
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "39.5.jpeg",
+          "score": 0.44753941893577576,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "39.4.jpeg",
+          "score": 0.26369884610176086,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.3087400123476982,
+      "selected_pairs": [
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "53.1.jpeg",
+          "score": 0.3681543469429016,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "53.3.jpeg",
+          "score": 0.2493256777524948,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.4252251088619232,
+      "selected_pairs": [
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "55.1.jpeg",
+          "score": 0.4428193271160126,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "55.2.jpeg",
+          "score": 0.40763089060783386,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "36",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.3208554834127426,
+      "selected_pairs": [
+        {
+          "lost_file": "36.5.jpeg",
+          "found_file": "6.2.jpg",
+          "score": 0.4072742760181427,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "36.6.jpeg",
+          "found_file": "6.3.jpg",
+          "score": 0.23443669080734253,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.06516631040722132,
+      "selected_pairs": [
+        {
+          "lost_file": "42.1.jpeg",
+          "found_file": "1.1.jpg",
+          "score": 0.11001116782426834,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.3.jpeg",
+          "found_file": "1.3.jpg",
+          "score": 0.020321452990174294,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.24309264868497849,
+      "selected_pairs": [
+        {
+          "lost_file": "42.1.jpeg",
+          "found_file": "18.1.jpg",
+          "score": 0.25994598865509033,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.3.jpeg",
+          "found_file": "18.2.jpg",
+          "score": 0.22623930871486664,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.24963880330324173,
+      "selected_pairs": [
+        {
+          "lost_file": "42.1.jpeg",
+          "found_file": "2.4.jpg",
+          "score": 0.2779506742954254,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.3.jpeg",
+          "found_file": "2.2.jpg",
+          "score": 0.22132693231105804,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2004450187087059,
+      "selected_pairs": [
+        {
+          "lost_file": "42.3.jpeg",
+          "found_file": "20.5.jpeg",
+          "score": 0.23184825479984283,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.2.jpeg",
+          "found_file": "20.3.jpeg",
+          "score": 0.16904178261756897,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.176099993288517,
+      "selected_pairs": [
+        {
+          "lost_file": "42.3.jpeg",
+          "found_file": "23.1.jpeg",
+          "score": 0.20942366123199463,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.1.jpeg",
+          "found_file": "23.2.jpeg",
+          "score": 0.14277632534503937,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2720898538827896,
+      "selected_pairs": [
+        {
+          "lost_file": "42.3.jpeg",
+          "found_file": "3.4.jpg",
+          "score": 0.29517489671707153,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.1.jpeg",
+          "found_file": "3.5.jpg",
+          "score": 0.2490048110485077,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.13205501437187195,
+      "selected_pairs": [
+        {
+          "lost_file": "42.3.jpeg",
+          "found_file": "30.2.jpeg",
+          "score": 0.17604781687259674,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.1.jpeg",
+          "found_file": "30.1.jpeg",
+          "score": 0.08806221187114716,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.3087715208530426,
+      "selected_pairs": [
+        {
+          "lost_file": "42.3.jpeg",
+          "found_file": "35.3.jpeg",
+          "score": 0.33301830291748047,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.1.jpeg",
+          "found_file": "35.1.jpeg",
+          "score": 0.28452473878860474,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.24610577523708344,
+      "selected_pairs": [
+        {
+          "lost_file": "42.3.jpeg",
+          "found_file": "39.4.jpeg",
+          "score": 0.27210620045661926,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.2.jpeg",
+          "found_file": "39.5.jpeg",
+          "score": 0.2201053500175476,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.15909309685230255,
+      "selected_pairs": [
+        {
+          "lost_file": "42.1.jpeg",
+          "found_file": "53.1.jpeg",
+          "score": 0.1606210172176361,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.2.jpeg",
+          "found_file": "53.3.jpeg",
+          "score": 0.157565176486969,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.20894796401262283,
+      "selected_pairs": [
+        {
+          "lost_file": "42.1.jpeg",
+          "found_file": "55.1.jpeg",
+          "score": 0.2532707452774048,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.2.jpeg",
+          "found_file": "55.2.jpeg",
+          "score": 0.16462518274784088,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "42",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.22910510003566742,
+      "selected_pairs": [
+        {
+          "lost_file": "42.3.jpeg",
+          "found_file": "6.2.jpg",
+          "score": 0.2549394369125366,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "42.2.jpeg",
+          "found_file": "6.1.jpg",
+          "score": 0.20327076315879822,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.17275060713291168,
+      "selected_pairs": [
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "1.1.jpg",
+          "score": 0.1878729909658432,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "1.3.jpg",
+          "score": 0.15762822329998016,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.22899188101291656,
+      "selected_pairs": [
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "18.3.jpg",
+          "score": 0.2690928280353546,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "18.2.jpg",
+          "score": 0.18889093399047852,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2423117384314537,
+      "selected_pairs": [
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "2.4.jpg",
+          "score": 0.2751252055168152,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "2.2.jpg",
+          "score": 0.20949827134609222,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.16147100925445557,
+      "selected_pairs": [
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "20.3.jpeg",
+          "score": 0.2361302524805069,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "20.5.jpeg",
+          "score": 0.08681176602840424,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.11678603664040565,
+      "selected_pairs": [
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "23.1.jpeg",
+          "score": 0.14206832647323608,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "23.3.jpeg",
+          "score": 0.09150374680757523,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.225955992937088,
+      "selected_pairs": [
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "3.3.jpg",
+          "score": 0.24145740270614624,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "3.4.jpg",
+          "score": 0.21045458316802979,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.1259707361459732,
+      "selected_pairs": [
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "30.2.jpeg",
+          "score": 0.17966662347316742,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "30.3.jpeg",
+          "score": 0.07227484881877899,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2812936007976532,
+      "selected_pairs": [
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "35.1.jpeg",
+          "score": 0.3123629093170166,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "35.3.jpeg",
+          "score": 0.2502242922782898,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.19052443653345108,
+      "selected_pairs": [
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "39.5.jpeg",
+          "score": 0.21739637851715088,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "39.3.jpeg",
+          "score": 0.16365249454975128,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.17862655967473984,
+      "selected_pairs": [
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "53.1.jpeg",
+          "score": 0.21983741223812103,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "53.3.jpeg",
+          "score": 0.13741570711135864,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.5211228728294373,
+      "selected_pairs": [
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "55.3.jpeg",
+          "score": 0.5315142869949341,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "55.2.jpeg",
+          "score": 0.5107314586639404,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "54",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 2,
+      "top2_average_global_similarity": 0.2362637221813202,
+      "selected_pairs": [
+        {
+          "lost_file": "54.3.jpeg",
+          "found_file": "6.2.jpg",
+          "score": 0.27118051052093506,
+          "pair_type": "Negative"
+        },
+        {
+          "lost_file": "54.4.jpeg",
+          "found_file": "6.3.jpg",
+          "score": 0.20134693384170532,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.0881640762090683,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "1.3.jpg",
+          "score": 0.0881640762090683,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.3786317706108093,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "18.1.jpg",
+          "score": 0.3786317706108093,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.1738308221101761,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "2.2.jpg",
+          "score": 0.1738308221101761,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.13977715373039246,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "20.3.jpeg",
+          "score": 0.13977715373039246,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.18504534661769867,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "23.3.jpeg",
+          "score": 0.18504534661769867,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.14420491456985474,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "3.3.jpg",
+          "score": 0.14420491456985474,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.1724284142255783,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "30.3.jpeg",
+          "score": 0.1724284142255783,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.21298713982105255,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "35.1.jpeg",
+          "score": 0.21298713982105255,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.1674538552761078,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "39.5.jpeg",
+          "score": 0.1674538552761078,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.33336859941482544,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "53.3.jpeg",
+          "score": 0.33336859941482544,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.38750767707824707,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "55.2.jpeg",
+          "score": 0.38750767707824707,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "56",
+      "found_item_id": "6",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.29658210277557373,
+      "selected_pairs": [
+        {
+          "lost_file": "56.5.jpeg",
+          "found_file": "6.2.jpg",
+          "score": 0.29658210277557373,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "1",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.23810714483261108,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "1.3.jpg",
+          "score": 0.23810714483261108,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "18",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.27573540806770325,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "18.1.jpg",
+          "score": 0.27573540806770325,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "2",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.44569024443626404,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "2.4.jpg",
+          "score": 0.44569024443626404,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "20",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.25737330317497253,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "20.5.jpeg",
+          "score": 0.25737330317497253,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "23",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.2558909058570862,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "23.2.jpeg",
+          "score": 0.2558909058570862,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "3",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.2570084035396576,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "3.3.jpg",
+          "score": 0.2570084035396576,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "30",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.24469827115535736,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "30.2.jpeg",
+          "score": 0.24469827115535736,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "35",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.4682186543941498,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "35.1.jpeg",
+          "score": 0.4682186543941498,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "39",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.4020160734653473,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "39.5.jpeg",
+          "score": 0.4020160734653473,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "53",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.22791199386119843,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "53.1.jpeg",
+          "score": 0.22791199386119843,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "55",
+      "label": "Negative",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.2739691734313965,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "55.1.jpeg",
+          "score": 0.2739691734313965,
+          "pair_type": "Negative"
+        }
+      ]
+    },
+    {
+      "lost_item_id": "6",
+      "found_item_id": "6",
+      "label": "Positive",
+      "selected_pair_count": 1,
+      "top2_average_global_similarity": 0.7690595984458923,
+      "selected_pairs": [
+        {
+          "lost_file": "6.4.jpg",
+          "found_file": "6.2.jpg",
+          "score": 0.7690595984458923,
+          "pair_type": "Positive"
+        }
+      ]
+    }
+  ],
+  "warning": "Exploratory analysis on the same dataset used to choose the threshold. Not independent validation and not MIRA-Net inference."
+}

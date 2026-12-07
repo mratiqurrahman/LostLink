@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 144" role="img" aria-label="LostLink location pin logo">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#082f52"/><stop offset="1" stop-color="#087f86"/></linearGradient></defs>
+ <path d="M64 8C31 8 8 32 8 63c0 35 56 75 56 75s56-40 56-75C120 32 97 8 64 8Z" fill="none" stroke="url(#g)" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M39 35v61h39" fill="none" stroke="#082f52" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+ <path d="M58 49h12l18 25V49h12v48H88L70 71v26H58Z" fill="#087f86"/>
+</svg>

@@ -1,0 +1,4 @@
+﻿lost_file,found_file,lost_item_id,found_item_id,pair_type,global_similarity,local_similarity,patch_match_coverage
+29.3.jpeg,30.3.jpeg,29,30,Negative,0.6560894250869751,0.7880344390869141,0.84765625
+23.4.jpeg,35.1.jpeg,23,35,Negative,0.655864953994751,0.8085097074508667,0.8671875
+36.5.jpeg,23.1.jpeg,36,23,Negative,0.6096541881561279,0.8299657702445984,0.892578125

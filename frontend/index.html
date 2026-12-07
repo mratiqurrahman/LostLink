@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102c46">
+  <meta name="description" content="LostLink — a privacy-first Lost & Found platform.">
+  <title>LostLink — Find what matters</title>
+  <link rel="icon" href="assets/lostlink-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="public-dashboard" class="public-dashboard">
+    <header class="public-header">
+      <a class="brand-lockup" href="#public-dashboard" aria-label="LostLink home"><img src="assets/lostlink-mark.svg" alt=""><span>Lost<span>Link</span><small>LOST & FOUND</small></span></a>
+      <div class="public-actions" aria-label="Account navigation"><button class="btn btn-quiet" data-auth="admin">Admin Login</button><button class="btn btn-quiet" data-auth="moderator">Moderator Login</button><button class="btn btn-outline" data-auth="login">User Login</button><button class="btn btn-primary" data-auth="register">Create Account</button></div>
+    </header>
+    <main id="public-page" class="public-main">
+      <section class="public-hero">
+        <div class="hero-copy"><div class="eyebrow-main">BANGLADESH · LOST & FOUND</div><h1>Find what matters.<br><span>Bring it back.</span></h1><p>Report a lost or found belonging, then let MIRA-Net help you discover possible matches — with personal information kept private.</p><div class="hero-actions"><button class="btn btn-primary btn-large" data-auth="register">Get started <span>→</span></button><button class="btn btn-outline btn-large" data-auth="login">I already have an account</button></div><div class="trust-line"><span>◈</span> Private by design <span>·</span> No public Lost or Found posts</div></div>
+        <div class="hero-art"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-card card-back"><span class="art-icon">⌖</span><b>Found something?</b><small>Keep it safe. Report privately.</small></div><div class="art-card card-front"><span class="art-icon">✣</span><b>Possible match</b><small>MIRA-Net ranking</small><div class="art-rank"><i></i><i></i><i></i><i></i><i></i></div></div><div class="art-pin"><img src="assets/lostlink-mark.svg" alt="LostLink mark"></div></div>
+      </section>
+      <section class="public-principles"><article><span>01</span><h3>Report privately</h3><p>Your Lost and Found reports are visible only to you and authorized staff.</p></article><article><span>02</span><h3>Choose a location</h3><p>Select a point on the map. Exact coordinates are never shown publicly.</p></article><article><span>03</span><h3>Review your matches</h3><p>MIRA-Net ranks possible Lost–Found candidates in your private workspace.</p></article></section>
+      <section class="public-note"><div><div class="eyebrow-main">YOUR PRIVACY COMES FIRST</div><h2>No public post feed.</h2><p>LostLink does not publicly display Lost Posts or Found Posts. Your reports and match results stay inside the appropriate signed-in workspace.</p></div><button class="btn btn-outline" data-public="privacy">Read our Privacy Policy</button></section>
+    </main>
+    <footer class="public-footer"><span>© 2026 LostLink</span><span>Privacy-first Lost & Found</span><div><button data-public="about">About</button><button data-public="privacy">Privacy Policy</button></div></footer>
+  </section>
+
+  <section id="auth-screen" class="auth-screen hidden">
+    <div class="auth-shell"><button id="auth-back" class="back-link">← Back to Public Dashboard</button><div class="auth-card"><div class="auth-brand-mini"><img src="assets/lostlink-mark.svg" alt=""><span>LostLink</span></div><div id="auth-form"></div><p class="auth-switch" id="auth-switch"></p><p class="auth-footnote">LostLink never publishes Lost or Found reports on the public dashboard.</p></div></div>
+  </section>
+
+  <div id="user-shell" class="app-shell hidden">
+    <aside class="sidebar" id="user-sidebar">
+      <div class="brand-lockup"><img src="assets/lostlink-mark.svg" alt=""><span>Lost<span>Link</span><small>USER WORKSPACE</small></span><button class="sidebar-close" id="user-sidebar-close" aria-label="Close navigation">×</button></div>
+      <div class="nav-label">MY WORKSPACE</div>
+      <nav class="side-nav">
+        <div class="nav-group"><button class="nav-item nav-parent" id="create-post-toggle"><i>＋</i><span>Create Post</span><b class="chevron">⌄</b></button><div class="nav-submenu" id="create-post-menu"><button class="nav-subitem" data-route="lost-post">Lost Post</button><button class="nav-subitem" data-route="found-post">Found Post</button></div></div>
+        <button class="nav-item" data-route="my-posts"><i>▤</i><span>My Post</span></button>
+        <button class="nav-item" data-route="matches"><i>✣</i><span>My Matches</span><b class="nav-pill">AI</b></button>
+        <button class="nav-item" data-route="my-claims"><i>✓</i><span>My Claims</span></button>
+        <button class="nav-item" data-route="claims-received"><i>⇥</i><span>Claims Received</span></button>
+        <div class="nav-label nav-spaced">ACCOUNT</div>
+        <button class="nav-item" data-route="profile"><i>◌</i><span>Profile</span></button>
+        <div class="nav-label nav-spaced">INFORMATION</div>
+        <button class="nav-item" data-route="about"><i>ⓘ</i><span>About</span></button>
+        <button class="nav-item" data-route="privacy"><i>◇</i><span>Privacy Policy</span></button>
+      </nav>
+      <div class="sidebar-bottom"><div class="privacy-mini"><span class="privacy-dot"></span><div><b>Your reports stay private</b><small>Only you can view your posts</small></div></div><button class="nav-item signout" id="user-signout"><i>↪</i><span>Sign out</span></button></div>
+    </aside>
+    <div class="sidebar-scrim" id="user-scrim"></div>
+    <main class="main-area"><header class="topbar"><button class="mobile-menu" id="user-menu">☰</button><div class="crumb"><span>User Dashboard</span><b>/</b><strong id="user-crumb">My Post</strong></div><div class="top-actions"><span class="service-status" id="service-status"><i></i> Checking services</span><button class="avatar" id="user-avatar">LL</button></div></header><div id="user-page" class="page-content"></div><footer class="page-footer">LOSTLINK <span>·</span> A safer way to reconnect belongings</footer></main>
+  </div>
+
+  <div id="staff-shell" class="app-shell hidden">
+    <aside class="sidebar" id="staff-sidebar"><div class="brand-lockup"><img src="assets/lostlink-mark.svg" alt=""><span>Lost<span>Link</span><small>STAFF WORKSPACE</small></span><button class="sidebar-close" id="staff-sidebar-close" aria-label="Close navigation">×</button></div>
+      <div class="nav-label">STAFF TOOLS</div><nav class="side-nav"><button class="nav-item" data-staff-route="dashboard"><i>▦</i><span>Dashboard</span></button><button class="nav-item" data-staff-route="posts"><i>▤</i><span>Manage Posts</span></button><button class="nav-item admin-only hidden" data-staff-route="audit"><i>◷</i><span>Audit Log</span></button><div class="nav-label nav-spaced">INFORMATION</div><button class="nav-item" data-staff-route="about"><i>ⓘ</i><span>About</span></button><button class="nav-item" data-staff-route="privacy"><i>◇</i><span>Privacy Policy</span></button></nav>
+      <div class="sidebar-bottom"><div class="privacy-mini"><span class="privacy-dot"></span><div><b id="staff-role-label">Staff access</b><small>Role-based permissions</small></div></div><button class="nav-item signout" id="staff-signout"><i>↪</i><span>Sign out</span></button></div>
+    </aside><div class="sidebar-scrim" id="staff-scrim"></div><main class="main-area"><header class="topbar"><button class="mobile-menu" id="staff-menu">☰</button><div class="crumb"><span>Staff Dashboard</span><b>/</b><strong id="staff-crumb">Dashboard</strong></div><div class="top-actions"><button class="avatar" id="staff-avatar">ST</button></div></header><div id="staff-page" class="page-content"></div><footer class="page-footer">LOSTLINK <span>·</span> Authorized staff workspace</footer></main>
+  </div>
+
+  <div id="modal-root"></div><div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>

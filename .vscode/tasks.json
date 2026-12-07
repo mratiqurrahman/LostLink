@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "LostLink: Import XAMPP database",
+      "type": "shell",
+      "command": "${workspaceFolder}\\database\\setup-xampp.bat",
+      "options": { "shell": { "executable": "C:\\Windows\\System32\\cmd.exe", "args": ["/d", "/c"] } },
+      "problemMatcher": []
+    },
+    {
+      "label": "LostLink: Deploy frontend to XAMPP",
+      "type": "shell",
+      "command": "${workspaceFolder}\\setup-frontend-xampp.bat",
+      "options": { "shell": { "executable": "C:\\Windows\\System32\\cmd.exe", "args": ["/d", "/c"] } },
+      "problemMatcher": []
+    },
+    {
+      "label": "LostLink: Run Java API",
+      "type": "shell",
+      "command": "${workspaceFolder}\\run-backend-xampp.bat",
+      "options": { "shell": { "executable": "C:\\Windows\\System32\\cmd.exe", "args": ["/d", "/c"] } },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "LostLink: Run MIRA-Net service",
+      "type": "shell",
+      "command": "${workspaceFolder}\\run-ml-service.bat",
+      "options": { "shell": { "executable": "C:\\Windows\\System32\\cmd.exe", "args": ["/d", "/c"] } },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "LostLink: Verify package",
+      "type": "shell",
+      "command": "python",
+      "args": ["${workspaceFolder}/tests/verify_package.py"],
+      "problemMatcher": []
+    }
+  ]
+}
